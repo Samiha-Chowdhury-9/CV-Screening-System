@@ -1,0 +1,302 @@
+﻿Candidate,Published sample role,Reference coverage,Reference rank,Rules rank,AI rank,Prior hybrid rank,Hybrid rank,Moved up,Rules coverage,AI coverage,Prior hybrid coverage,Hybrid coverage,sql_reporting_rules_status,sql_reporting_rules_source,sql_reporting_rules_excerpt,sql_reporting_rules_basis,sql_reporting_ai_status,sql_reporting_ai_source,sql_reporting_ai_excerpt,sql_reporting_ai_basis,sql_reporting_prior hybrid_status,sql_reporting_prior hybrid_source,sql_reporting_prior hybrid_excerpt,sql_reporting_prior hybrid_basis,sql_reporting_hybrid_status,sql_reporting_hybrid_source,sql_reporting_hybrid_excerpt,sql_reporting_hybrid_basis,excel_analysis_rules_status,excel_analysis_rules_source,excel_analysis_rules_excerpt,excel_analysis_rules_basis,excel_analysis_ai_status,excel_analysis_ai_source,excel_analysis_ai_excerpt,excel_analysis_ai_basis,excel_analysis_prior hybrid_status,excel_analysis_prior hybrid_source,excel_analysis_prior hybrid_excerpt,excel_analysis_prior hybrid_basis,excel_analysis_hybrid_status,excel_analysis_hybrid_source,excel_analysis_hybrid_excerpt,excel_analysis_hybrid_basis,dashboard_reporting_rules_status,dashboard_reporting_rules_source,dashboard_reporting_rules_excerpt,dashboard_reporting_rules_basis,dashboard_reporting_ai_status,dashboard_reporting_ai_source,dashboard_reporting_ai_excerpt,dashboard_reporting_ai_basis,dashboard_reporting_prior hybrid_status,dashboard_reporting_prior hybrid_source,dashboard_reporting_prior hybrid_excerpt,dashboard_reporting_prior hybrid_basis,dashboard_reporting_hybrid_status,dashboard_reporting_hybrid_source,dashboard_reporting_hybrid_excerpt,dashboard_reporting_hybrid_basis,data_validation_rules_status,data_validation_rules_source,data_validation_rules_excerpt,data_validation_rules_basis,data_validation_ai_status,data_validation_ai_source,data_validation_ai_excerpt,data_validation_ai_basis,data_validation_prior hybrid_status,data_validation_prior hybrid_source,data_validation_prior hybrid_excerpt,data_validation_prior hybrid_basis,data_validation_hybrid_status,data_validation_hybrid_source,data_validation_hybrid_excerpt,data_validation_hybrid_basis,communicating_findings_rules_status,communicating_findings_rules_source,communicating_findings_rules_excerpt,communicating_findings_rules_basis,communicating_findings_ai_status,communicating_findings_ai_source,communicating_findings_ai_excerpt,communicating_findings_ai_basis,communicating_findings_prior hybrid_status,communicating_findings_prior hybrid_source,communicating_findings_prior hybrid_excerpt,communicating_findings_prior hybrid_basis,communicating_findings_hybrid_status,communicating_findings_hybrid_source,communicating_findings_hybrid_excerpt,communicating_findings_hybrid_basis
+R2-014,healthcare-financial-analyst,65.0,6,3,18,1,1,2,60.0,0.0,60.0,60.0,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Supported,Page 1,"Reconciled ﬁnancial transactions with QuickBooks,
+reducing discrepancies by 8%
+Used MS Excel for sales data analysis, identifying product
+categories that drove an additional $3M in revenue",,Unresolved,,,,Supported,Page 1,"Used MS Excel for sales data analysis, identifying product
+categories that drove an additional $3M in revenue",Criterion-specific rule,Supported,Page 1,"Used MS Excel for sales data analysis, identifying product
+categories that drove an additional $3M in revenue",Criterion-specific rule,Supported,Page 1,"Built eight dashboards using IBM Cognos Analytics to
+monitor ﬁnancial KPIs and enhance reporting accuracy",,Unresolved,,,,Supported,Page 1,"Built eight dashboards using IBM Cognos Analytics to
+monitor ﬁnancial KPIs and enhance reporting accuracy",Criterion-specific rule,Supported,Page 1,"Built eight dashboards using IBM Cognos Analytics to
+monitor ﬁnancial KPIs and enhance reporting accuracy",Criterion-specific rule,Supported,Page 1,"Reconciled ﬁnancial transactions with QuickBooks,
+reducing discrepancies by 8%
+Used MS Excel for sales data analysis, identifying product
+categories that drove an additional $3M in revenue",,Unresolved,,,,Supported,Page 1,"Reconciled ﬁnancial transactions with QuickBooks,
+reducing discrepancies by 8%",Criterion-specific rule,Supported,Page 1,"Reconciled ﬁnancial transactions with QuickBooks,
+reducing discrepancies by 8%",Criterion-specific rule,Mention only,Page 1,"Formulated 2 ﬁnancial models in Adaptive Insights
+Financial Analyst Intern
+The TJX Companies
+2017 - 2018 Boston, MA",,Unresolved,,,,Unresolved,,,,Unresolved,,,
+R2-005,business-intelligence-analyst-5,42.5,9,5,8,2,2,3,50.0,15.0,57.5,57.5,Supported,Page 1,"Managed and optimized Google BigQuery, leading to a 77% reduction in query response times.",,Unresolved,,,,Supported,Page 1,"Managed and optimized Google BigQuery, leading to a 77% reduction in query response times.",Criterion-specific rule,Supported,Page 1,"Managed and optimized Google BigQuery, leading to a 77% reduction in query response times.",Criterion-specific rule,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Supported,Page 1,"Developed interactive data visualizations using D3.js, which improved user engagement by 78%.",,Unresolved,,,,Supported,Page 1,"Developed interactive data visualizations using D3.js, which improved user engagement by 78%.",Criterion-specific rule,Supported,Page 1,"Developed interactive data visualizations using D3.js, which improved user engagement by 78%.",Criterion-specific rule,Mention only,Page 1,"Assisted in data quality assessments and cleansing, enhancing data accuracy and reducing errors by
+31%.",,Supported,Page 1,"Assisted in data quality assessments and cleansing, enhancing data accuracy and reducing errors by
+31%.",,Partial,Page 1,"Assisted in data quality assessments and cleansing, enhancing data accuracy and reducing errors by
+31%.",Criterion-specific rule,Partial,Page 1,"Assisted in data quality assessments and cleansing, enhancing data accuracy and reducing errors by
+31%.",Criterion-specific rule,Mention only,Page 1,"Conducted data analysis using IBM Watson Analytics, uncovering insights that contributed to a 54%
+increase in sales conversion rates.",,Unresolved,,,,Unresolved,,,,Unresolved,,,
+R2-004,business-intelligence-analyst-4,65,5,1,14,3,3,-2,65.0,0.0,50.0,50.0,Supported,Page 1,"Optimized data retrieval in Microsoft Azure SQL Data Warehouse,
+achieving a 71% reduction in query response times.",,Unresolved,,,,Supported,Page 1,"Optimized data retrieval in Microsoft Azure SQL Data Warehouse,
+achieving a 71% reduction in query response times.",Criterion-specific rule,Supported,Page 1,"Optimized data retrieval in Microsoft Azure SQL Data Warehouse,
+achieving a 71% reduction in query response times.",Criterion-specific rule,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Supported,Page 1,"Developed advanced data visualizations in QlikView, which
+resulted in a 74% improvement in data accessibility.",,Unresolved,,,,Supported,Page 1,"Developed advanced data visualizations in QlikView, which
+resulted in a 74% improvement in data accessibility.",Criterion-specific rule,Supported,Page 1,"Developed advanced data visualizations in QlikView, which
+resulted in a 74% improvement in data accessibility.",Criterion-specific rule,Supported,Page 1,"Performed data quality assessments, identifying and rectifying
+data anomalies, resulting in a 74% increase in data reliability.
+Junior System Analyst
+Comcast
+Philadelphia, PA | 2012 - 2015",,Unresolved,,,,Unresolved,,,,Unresolved,,,,Mention only,Page 1,"Created real-time dashboards using Google Data Studio, leading
+to a 44% increase in user engagement and data-driven insights.",,Unresolved,,,,Unresolved,,,,Unresolved,,,
+R2-001,business-intelligence-analyst-standout,75,1,2,2,4,4,-2,60.0,30.0,45.0,45.0,Partial,Page 1,"Constructed 60+ SQL statements to use with new dimensions and
+measures",,Unresolved,,,,Unresolved,,,,Unresolved,,,,Mention only,Page 1,"Business Management
+Statistical Analysis
+SQL
+Looker
+Tableau
+Excel
+Written and Oral Communication
+Creative Problem Solving
+Attention to Detail",,Unresolved,,,,Unresolved,,,,Unresolved,,,,Supported,Page 1,"Built 25+ dashboards and reports, illustrating the fall-out rate of
+customers engaged in a product purchase funnel
+Junior Business Intelligence Analyst
+Integra Partners
+July 2014 - January 2018 New York, NY",,Supported,Page 1,"Built 25+ dashboards and reports, illustrating the fall-out rate of
+customers engaged in a product purchase funnel
+Junior Business Intelligence Analyst
+Integra Partners
+July 2014 - January 2018 New York, NY",,Supported,Page 1,"Built 25+ dashboards and reports, illustrating the fall-out rate of
+customers engaged in a product purchase funnel
+Junior Business Intelligence Analyst
+Integra Partners
+July 2014 - January 2018 New York, NY",Criterion-specific rule,Supported,Page 1,"Built 3 new dashboards and 10+ reports to meet the needs of the
+business, gathering all appropriate requirements",Criterion-specific rule,Supported,Page 1,"Discovered data stories and insights and presented ﬁndings to 12
+executive team members
+Deﬁned and validated data by working with 13 business partners to
+ensure data quality",,Unresolved,,,,Supported,Page 1,"Deﬁned and validated data by working with 13 business partners to
+ensure data quality",Criterion-specific rule,Supported,Page 1,"Deﬁned and validated data by working with 13 business partners to
+ensure data quality",Criterion-specific rule,Supported,Page 1,"Discovered data stories and insights and presented ﬁndings to 12
+executive team members
+Deﬁned and validated data by working with 13 business partners to
+ensure data quality",,Supported,Page 1,"Discovered data stories and insights and presented ﬁndings to 12
+executive team members",,Supported,Page 1,"Discovered data stories and insights and presented ﬁndings to 12
+executive team members",Criterion-specific rule,Supported,Page 1,"Discovered data stories and insights and presented ﬁndings to 12
+executive team members",Criterion-specific rule
+R2-008,business-intelligence-analyst-8,75,2,10,1,5,5,5,30.0,50.0,45.0,45.0,Supported,Page 1,"Developed a framework for tracking Zimmer Biomet’s HIPAA
+regulatory compliance, lowering non-compliance incidents by
+18%.
+Business Operations Analyst
+CNO Financial Group
+2019 - 2022 Carmel, IN
+Held data audits using SQLite for double-checking annual
+ﬁnancial records, expediting the average audit time by 51
+minutes.",,Supported,Page 1,"Developed a framework for tracking Zimmer Biomet’s HIPAA
+regulatory compliance, lowering non-compliance incidents by
+18%.
+Business Operations Analyst
+CNO Financial Group
+2019 - 2022 Carmel, IN
+Held data audits using SQLite for double-checking annual
+ﬁnancial records, expediting the average audit time by 51
+minutes.",,Supported,Page 1,"Developed a framework for tracking Zimmer Biomet’s HIPAA
+regulatory compliance, lowering non-compliance incidents by
+18%.
+Business Operations Analyst
+CNO Financial Group
+2019 - 2022 Carmel, IN
+Held data audits using SQLite for double-checking annual
+ﬁnancial records, expediting the average audit time by 51
+minutes.",AI assessed an anchored passage,Supported,Page 1,"Developed a framework for tracking Zimmer Biomet’s HIPAA
+regulatory compliance, lowering non-compliance incidents by
+18%.
+Business Operations Analyst
+CNO Financial Group
+2019 - 2022 Carmel, IN
+Held data audits using SQLite for double-checking annual
+ﬁnancial records, expediting the average audit time by 51
+minutes.",AI assessed an anchored passage,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Mention only,Page 1,"Built 3 Google Cloud SQL dashboards for learning the latest
+healthcare market demands, resulting in a 14% increase in
+successful orthopedics product launches. 
+Used PostgreSQL for patient demographic analysis, improving
+the accuracy of targeted health programs by 26%.",,Supported,Page 1,"Created IBM Db2 reports to display monthly sales growth,
+improving revenue visibility for 3 departments.",,Mention only,Page 1,"Built 3 Google Cloud SQL dashboards for learning the latest
+healthcare market demands, resulting in a 14% increase in
+successful orthopedics product launches.",Criterion-specific rule,Mention only,Page 1,"Built 3 Google Cloud SQL dashboards for learning the latest
+healthcare market demands, resulting in a 14% increase in
+successful orthopedics product launches.",Criterion-specific rule,Unresolved,,,,Unresolved,,,,Supported,Page 1,"Developed a framework for tracking Zimmer Biomet’s HIPAA
+regulatory compliance, lowering non-compliance incidents by
+18%.
+Business Operations Analyst
+CNO Financial Group
+2019 - 2022 Carmel, IN
+Held data audits using SQLite for double-checking annual
+ﬁnancial records, expediting the average audit time by 51
+minutes.",Criterion-specific rule,Supported,Page 1,"Developed a framework for tracking Zimmer Biomet’s HIPAA
+regulatory compliance, lowering non-compliance incidents by
+18%.
+Business Operations Analyst
+CNO Financial Group
+2019 - 2022 Carmel, IN
+Held data audits using SQLite for double-checking annual
+ﬁnancial records, expediting the average audit time by 51
+minutes.",Criterion-specific rule,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,
+R2-007,business-intelligence-analyst-7,67.5,4,6,6,9,6,0,50.0,20.0,20.0,35.0,Supported,Page 1,"Analyzed gas production trends on Snowﬂake, helping the
+team allocate 3 more resources efﬁciently.",,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Supported,Page 1,"Built Google BigQuery dashboards for real-time supply
+chain insights, reducing time to identify bottlenecks by 3
+days.",,Partial,Page 1,"Customized customer journey heatmaps to learn repetitive
+pain points, mitigating drop-off rates by 24%.",,Supported,Page 1,"Built Google BigQuery dashboards for real-time supply
+chain insights, reducing time to identify bottlenecks by 3
+days.",Criterion-specific rule,Supported,Page 1,"Built Google BigQuery dashboards for real-time supply
+chain insights, reducing time to identify bottlenecks by 3
+days.",Criterion-specific rule,Unresolved,,,,Unresolved,,,,Unresolved,,,,Supported,Page 1,"Leveraged SAP BW’s standard reports for daily operations,
+eliminating 43% of data errors found in manually-created
+reports.",AI assessed an anchored passage,Mention only,Page 1,"Built Google BigQuery dashboards for real-time supply
+chain insights, reducing time to identify bottlenecks by 3
+days.",,Supported,Page 1,"Provided season-based Greenplum insights to senior sales
+employees, ensuring the company met 97% of all B2B
+demands during peak months.
+Marketing Data Analyst
+Shell
+2015 - 2018 / Houston, TX",,Unresolved,,,,Unresolved,,,
+R2-006,business-intelligence-analyst-6,30,12,9,5,8,7,2,30.0,20.0,20.0,30.0,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Supported,Page 1,"Designed Sisense dashboards to view inventory trends and
+provide timely replenishment updates to retail associates,
+preventing 17 stockouts across 9 Nordstrom stores.",,Supported,Page 1,"Designed Sisense dashboards to view inventory trends and
+provide timely replenishment updates to retail associates,
+preventing 17 stockouts across 9 Nordstrom stores.",,Supported,Page 1,"Designed Sisense dashboards to view inventory trends and
+provide timely replenishment updates to retail associates,
+preventing 17 stockouts across 9 Nordstrom stores.",Criterion-specific rule,Supported,Page 1,"Developed a Tableau dashboard to visualize supply chain
+metrics, increasing monthly reporting accuracy by 18%.",Criterion-specific rule,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Supported,Page 1,"Introduced Domo to leverage AI-generated insights,
+allowing the sales team to access consumer behavior data 4
+days quicker.
+Reporting Analyst
+Costco Wholesale
+2017 - 2020 Seattle, WA",,Unresolved,,,,Unresolved,,,,Supported,Page 1,"Reported underperforming regions found on QlikView
+analysis, enabling the marketing team to revamp campaigns
+and boost sales by 27% post-strategy realignment.",Criterion-specific rule
+R2-009,financial-analyst,30,13,13,15,10,8,5,5.0,0.0,20.0,30.0,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Mention only,Page 1,"MS Excel
+Original Research
+Budget Development
+Project Management
+Data Analysis
+M&A",,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Supported,Page 1,"· Designed and created weekly and monthly comprehensive spending
+reports, abstracts, and charts to present data and guide investment
+strategies, and performed ad-hoc analysis and reporting.",Criterion-specific rule,Supported,Page 1,"· Designed and created weekly and monthly comprehensive spending
+reports, abstracts, and charts to present data and guide investment
+strategies, and performed ad-hoc analysis and reporting.",Criterion-specific rule,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Partial,Page 1,"· Update daily cash position through analysis, investigation, and
+reporting on key movements and trends in the P&L lines.",,Unresolved,,,,Mention only,Page 1,"· Update daily cash position through analysis, investigation, and
+reporting on key movements and trends in the P&L lines.",Criterion-specific rule,Supported,Page 1,"· Established new forecasting tracking and management reporting
+system to improve availability and accuracy of ﬁnancial data,
+triggering a 14% increase in accuracy.
+Financial Analysis Intern
+RaceTrac
+January 2016 - April 2016 Atlanta, GA",Criterion-specific rule
+R2-003,business-intelligence-analyst-3,42.5,8,4,10,6,9,-5,57.5,10.0,27.5,27.5,Supported,Page 1,"Implemented advanced data modeling techniques with
+Snowﬂake, which reduced report generation time by 29%.",,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Supported,Page 1,"Utilized Microsoft Power BI to develop comprehensive
+interactive dashboards, resulting in a 44% increase in data
+accessibility.",,Partial,Page 1,"Worked with cross-functional teams on IBM Data Architect to
+optimize data architecture, which resulted in a 72% reduction
+data storage costs.
+BI Report Developer
+Home Depot
+2016 - 2019 / Atlanta, GA",,Supported,Page 1,"Utilized Microsoft Power BI to develop comprehensive
+interactive dashboards, resulting in a 44% increase in data
+accessibility.",AI assessed an anchored passage,Supported,Page 1,"Designed customized reports using Tableau, enhancing data-
+driven decision-making capabilities and reducing reporting
+errors by 51%.",Criterion-specific rule,Partial,Page 1,"Collaborated to implement automated data validation scripts,
+which reduced data validation time by 17%.
+Business Intelligence Analyst
+KEVIN MITCHELL",,Unresolved,,,,Partial,Page 1,"Assisted in data analysis tasks, including data cleansing and
+transformation, contributing to a 66% improvement in data
+quality.",Criterion-specific rule,Partial,Page 1,"Assisted in data analysis tasks, including data cleansing and
+transformation, contributing to a 66% improvement in data
+quality.",Criterion-specific rule,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,
+R2-011,financial-analyst-intern,17.5,16,14,11,7,10,4,5.0,10.0,25.0,25.0,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Supported,Page 1,"Applied attention to detail in verifying product prices, which resulted in a 98.8% accuracy rate.",Criterion-specific rule,Supported,Page 1,"Applied attention to detail in verifying product prices, which resulted in a 98.8% accuracy rate.",Criterion-specific rule,Partial,Page 1,"Presented strategic ﬁndings informed by MATLAB on market trends and industry forecasts to a class of 44
+students.",,Supported,Page 1,"Presented strategic ﬁndings informed by MATLAB on market trends and industry forecasts to a class of 44
+students.",,Supported,Page 1,"Presented strategic ﬁndings informed by MATLAB on market trends and industry forecasts to a class of 44
+students.",Criterion-specific rule,Supported,Page 1,"Presented strategic ﬁndings informed by MATLAB on market trends and industry forecasts to a class of 44
+students.",Criterion-specific rule
+R2-002,business-intelligence-analyst-2,32.5,11,17,9,17,11,6,0.0,10.0,0.0,15.0,Unresolved,,,,Unresolved,,,,Unresolved,,,,Partial,Page 1,"Collaborated with cross-functional teams to optimize
+Amazon Redshift data warehouse, leading to a 63%
+improvement in query performance.",Criterion-specific rule,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Mention only,Page 1,"Tableau
+Microsoft Power BI
+Amazon Redshift
+Talend
+Erwin Data Modeler
+R
+TensorFlow
+Oracle Database
+Apache Kafka
+Microsoft Teams",,Partial,Page 1,"Led in-depth training sessions for team members, improving
+Tableau proﬁciency across the department by 51%.",,Unresolved,,,,Unresolved,,,,Mention only,Page 1,"Enacted data governance policies and procedures, ensuring
+data quality and compliance with industry standards.",,Unresolved,,,,Unresolved,,,,Unresolved,,,,Mention only,Page 1,"Conducted advanced statistical analysis using R to uncover
+insights that contributed to a 12% increase in sales
+conversion rates.",,Unresolved,,,,Unresolved,,,,Unresolved,,,
+R2-023,customer-service-consultant,5.0,21,23,23,24,12,11,0.0,0.0,0.0,15.0,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Supported,Page 1,"Collected, tracked, and reported standardized performance
+metrics for 100+ employees",Criterion-specific rule,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,
+R2-024,senior-office-assistant,12.5,18,24,24,11,13,11,0.0,0.0,15.0,15.0,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Supported,Page 1,"Handled deposits & loan payments, veriﬁed cash totals, cashed
+checks, and obtained required authorization",Criterion-specific rule,Supported,Page 1,"Handled deposits & loan payments, veriﬁed cash totals, cashed
+checks, and obtained required authorization",Criterion-specific rule,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,
+R2-012,financial-reporting-analyst,70.0,3,7,4,12,14,-7,35.0,22.5,12.5,12.5,Mention only,Page 1,"Managed the integration of Snowﬂake into cost accounting processes,
+enhancing data consolidation speed by 27% and saving 19 hours in
+ﬁnancial reporting per quarter",,Unresolved,,,,Unresolved,,,,Unresolved,,,,Mention only,Page 1,"Led the integration of Microsoft Excel into cost accounting practices,
+reducing manual data entry errors by 23%
+Junior Accountant
+Noblesville Schools
+2016 - 2019 Noblesville, IN",,Partial,Page 1,"Led the integration of Microsoft Excel into cost accounting practices,
+reducing manual data entry errors by 23%
+Junior Accountant
+Noblesville Schools
+2016 - 2019 Noblesville, IN",,Partial,Page 1,"Led the integration of Microsoft Excel into cost accounting practices,
+reducing manual data entry errors by 23%
+Junior Accountant
+Noblesville Schools
+2016 - 2019 Noblesville, IN",AI assessed an anchored passage,Partial,Page 1,"Led the integration of Microsoft Excel into cost accounting practices,
+reducing manual data entry errors by 23%
+Junior Accountant
+Noblesville Schools
+2016 - 2019 Noblesville, IN",AI assessed an anchored passage,Supported,Page 1,"Expanded the use of Tableau for ﬁnancial analytics, which increased
+data visualization capabilities by 43%",,Partial,Page 1,"Led the integration of Microsoft Excel into cost accounting practices,
+reducing manual data entry errors by 23%
+Junior Accountant
+Noblesville Schools
+2016 - 2019 Noblesville, IN",,Unresolved,,,,Unresolved,,,,Supported,Page 1,"Systematized reconciliation using Workiva Wdesk, improving workﬂow
+efﬁciency by 28% and reducing discrepancies by $50,287 over a year
+Cost Accountant
+Cummins Filtration
+2019 - 2023 Columbus, IN",,Unresolved,,,,Unresolved,,,,Unresolved,,,,Mention only,Page 1,"Authored detailed ﬁnancial summaries with Excel for transparency and
+better budget management, saving the district $70,876 per year",,Unresolved,,,,Unresolved,,,,Unresolved,,,
+R2-010,budget-analyst,17.5,15,12,16,13,15,-3,10.0,0.0,10.0,10.0,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Supported,Page 1,"Developed and delivered 30+ management reports to communicate
+key trends and opportunities
+Deﬁned and reﬁned 23 driver-based forecasts by developing a deep
+understanding of global compensation",,Unresolved,,,,Supported,Page 1,"Developed and delivered 30+ management reports to communicate
+key trends and opportunities",Criterion-specific rule,Supported,Page 1,"Developed and delivered 30+ management reports to communicate
+key trends and opportunities",Criterion-specific rule
+R2-018,medical-office-assistant,7.5,19,16,12,15,16,0,5.0,10.0,10.0,10.0,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Partial,Page 1,"Veriﬁed 20+ patient charts and documents daily
+Medical Ofﬁce Receptionist
+Montgomery St.",AI assessed an anchored passage,Partial,Page 1,"Veriﬁed 20+ patient charts and documents daily
+Medical Ofﬁce Receptionist
+Montgomery St.",AI assessed an anchored passage,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Partial,Page 1,"Communicated with patients regarding upcoming appointments,
+test results, and physician availability",,Supported,Page 1,"Communicated with patients regarding upcoming appointments,
+test results, and physician availability",,Unresolved,,,,Unresolved,,,
+R2-016,real-estate-financial-analyst,57.5,7,11,3,16,17,-6,20.0,30.0,7.5,7.5,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Mention only,Page 1,"Microsoft Excel
+Argus Enterprise
+CoStar
+Tableau
+Yardi Voyager
+Reonomy
+S&P Capital IQ
+Real Capital Analytics
+Buildium
+QuickBooks",,Unresolved,,,,Unresolved,,,,Unresolved,,,,Supported,Page 1,"Spearheaded the preparation of quarterly ﬁnancial reports
+using Tableau, reducing report generation time by four days",,Supported,Page 1,"Spearheaded the preparation of quarterly ﬁnancial reports
+using Tableau, reducing report generation time by four days",,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Partial,Page 1,"Collaborated with the ﬁnance team to input property data
+into Argus Enterprise, enhancing the accuracy of asset
+valuations for a portfolio worth $16M",Criterion-specific rule,Partial,Page 1,"Collaborated with the ﬁnance team to input property data
+into Argus Enterprise, enhancing the accuracy of asset
+valuations for a portfolio worth $16M",Criterion-specific rule,Mention only,Page 1,"Analyzed market trends in CoStar to identify 8 key
+opportunities, boosting potential acquisitions by 6%",,Supported,Page 1,"Formulated detailed lease audit reports for clients, aiding
+the discovery of $32,460+ in potential savings",,Unresolved,,,,Unresolved,,,
+R2-013,financial-planning-analyst,30,14,15,17,14,18,-3,5.0,0.0,10.0,0.0,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Partial,Page 1,"· Updated daily cash position through analysis, investigation,
+and reporting on key movements and trends in the proﬁt
+and loss lines, increasing earnings by 25%
+Junior Financial Analyst
+AlohaCare
+November 2019 - December 2020 Honolulu, HI",,Unresolved,,,,Supported,Page 1,"· Provided ﬁnancial guidance to Business/Functions,
+contributing to a 19% growth trend by developing strategic
+long-range planning recommendations for management",Criterion-specific rule,Unresolved,,,
+R2-015,financial-crime-analyst,17.5,17,18,19,18,19,-1,0.0,0.0,0.0,0.0,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,
+R2-017,office-assistant,0,22,19,20,19,20,-1,0.0,0.0,0.0,0.0,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,
+R2-019,front-office-assistant,0,23,20,21,20,21,-1,0.0,0.0,0.0,0.0,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,
+R2-020,customer-care,0,24,21,22,21,22,-1,0.0,0.0,0.0,0.0,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,
+R2-021,customer-service-coordinator,5.0,20,22,13,22,23,-1,0.0,10.0,0.0,0.0,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Supported,Page 1,Prepared and presented bi-annual customer service reports to 21 executives and stakeholders,,Unresolved,,,,Unresolved,,,
+R2-022,medical-customer-service,35,10,8,7,23,24,-16,35.0,20.0,0.0,0.0,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Supported,Page 1,"Utilized Tableau to create visual reports on record retrieval
+efﬁciency, reducing document handling delays by 9%",,Supported,Page 1,"Utilized Tableau to create visual reports on record retrieval
+efﬁciency, reducing document handling delays by 9%",,Unresolved,,,,Unresolved,,,,Supported,Page 1,"Evaluated record discrepancies in Waystar’s billing reports,
+resolving 12% of missing claims and saving the
+department $36K per year",,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,,Unresolved,,,

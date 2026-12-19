@@ -1,0 +1,52 @@
+:root {
+    --ink: #20223a;
+    --muted: #596077;
+    --accent: #5548bd;
+    --line: #dedee9;
+    --sheet: #ffffff;
+}
+
+[data-testid="stAppViewContainer"] { background: #f6f6fa; }
+[data-testid="stHeader"] { background: transparent; }
+.stMainBlockContainer { max-width: 77rem; padding: 2.6rem 2.4rem 4rem; }
+.stMain { color: var(--ink); }
+.role-banner, .weight-row { font-family: "Source Sans Pro", "Segoe UI", sans-serif; }
+.role-banner {
+    position: relative; isolation: isolate; overflow: hidden; display: flex; align-items: center;
+    min-height: 10.3rem; padding: 2rem clamp(1.5rem, 4vw, 3rem); margin-bottom: .4rem;
+    border-radius: 1.15rem; color: white;
+    background: linear-gradient(110deg, #202039 10%, #33305d 65%, #54477c);
+}
+.stMain .role-banner h1 { margin: 0; padding: 0; font-family: inherit; color: white; font-size: clamp(2.2rem, 3.8vw, 3.5rem); letter-spacing: -.052em; font-weight: 650; line-height: 1.08; }
+.role-banner p { color: #e0deed; margin: .65rem 0 0; font-size: 1.03rem; line-height: 1.5; }
+.role-banner > div:first-child { max-width: 76%; }
+.paper-art { position: absolute; width: 9.5rem; height: 8.5rem; right: 5%; top: 1.2rem; z-index: -1; transform: rotate(9deg); }
+.paper-art i { position: absolute; display: block; width: 6rem; height: 7.4rem; right: .5rem; top: .5rem; border: 1px solid #d8d4ff69; border-radius: .5rem; background: #7971a1; transform: rotate(18deg); }
+.paper-art i:nth-child(2) { right: 1.4rem; top: .3rem; background: #ada6cf; transform: rotate(7deg); }
+.paper-art i:last-child { right: 2.2rem; top: .2rem; background: #e7e4f5; transform: rotate(-8deg); padding: 1rem .8rem; box-shadow: 0 6px 16px #19152d26; }
+.paper-art b { display: block; height: .24rem; border-radius: 4px; margin-bottom: .5rem; background: #b9b2d7; }
+.paper-art b:first-child { width: 1.18rem; height: 1.18rem; border-radius: 50%; background: #8175b2; margin-bottom: .85rem; }
+.paper-art b:nth-child(3) { width: 83%; }
+.paper-art b:last-child { width: 61%; }
+.st-key-intake_panel, .st-key-rubric_panel, .st-key-results_panel {
+    background: var(--sheet); padding: clamp(1.1rem, 2.2vw, 1.75rem) !important;
+    border: 1px solid var(--line) !important; border-radius: 1rem !important;
+    box-shadow: 0 3px 14px #24213d05;
+}
+.stMain h3 { letter-spacing: -.035em; font-size: 1.4rem; font-weight: 660; color: var(--ink); }
+.stMain [data-testid="stWidgetLabel"] p { color: #37394e; font-weight: 600; }
+.stMain [data-testid="stMetric"] { background: #f8f7fc; border-color: var(--line); }
+.stMain [data-testid="stMetricValue"] { color: #39336b; font-weight: 650; }
+.stMain [data-testid="stText"] { padding: .75rem 1rem; border-left: 3px solid #ada4ed; background: #f6f5fb; white-space: pre-wrap; overflow-wrap: anywhere; }
+.weights { display: grid; gap: .9rem; margin: .2rem 0 .45rem; }
+.weight-row { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: baseline; gap: .3rem .6rem; font-size: .94rem; }
+.weight-row strong { color: #494170; font-variant-numeric: tabular-nums; font-size: .88rem; }
+.track { height: 5px; background: #eeedf4; grid-column: 1 / -1; border-radius: 9px; overflow: hidden; }
+.track i { display: block; height: 100%; border-radius: inherit; background: #8174ca; }
+@media (max-width: 760px) {
+    .stMainBlockContainer { padding: 2.8rem 1rem 2rem; }
+    .role-banner { min-height: 8rem; padding: 1.5rem; }
+    .role-banner > div:first-child { max-width: 100%; }
+    .paper-art { display: none; }
+    .stMain .role-banner h1 { font-size: 2.15rem; }
+}

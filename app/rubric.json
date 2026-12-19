@@ -1,0 +1,124 @@
+{
+  "job_title": "Data Analyst",
+  "criteria": [
+    {
+      "id": "sql_reporting",
+      "label": "SQL for reporting",
+      "weight": 30,
+      "mandatory": false,
+      "description": "Query relational data for analysis or reporting.",
+      "aliases": [
+        "sql",
+        "tsql",
+        "t-sql",
+        "mysql",
+        "postgresql",
+        "postgres",
+        "sql server",
+        "ssms",
+        "bigquery",
+        "snowflake",
+        "sqlite"
+      ],
+      "action": "quer(?:y|ied|ying)|writ(?:e|ing)|wrote|written|join(?:ed|ing)?|extract(?:ed|ing)?|pull(?:ed|ing)?|analy[sz](?:e|ed|ing)|aggregat(?:e|ed|ing)|compil(?:e|ed|ing)|optimis(?:e|ed|ing)|optimiz(?:e|ed|ing)|built|build|creat(?:e|ed|ing)|develop(?:ed|ing)?|resolv(?:e|ed|ing)|us(?:e|ed|ing)|clean(?:ed|ing)?|model(?:ed|led|ing|ling)?|transform(?:ed|ing)?",
+      "task": "quer(?:y|ies|ied|ying)|joins?|extracts?|records?|transactions?|datasets?|tables?|report(?:s|ing)?|metrics?|analys(?:is|es)|analy[sz](?:e|ed|ing)|data|ctes?|views?"
+    },
+    {
+      "id": "excel_analysis",
+      "label": "Excel analysis",
+      "weight": 25,
+      "mandatory": false,
+      "description": "Use Excel to analyze trends, reconcile data, or build analytical workbooks.",
+      "aliases": [
+        "excel",
+        "pivot table",
+        "pivot tables",
+        "pivottable",
+        "pivottables",
+        "xlookup",
+        "vlookup",
+        "power query"
+      ],
+      "action": "analy[sz](?:e|ed|ing)|model(?:ed|led|ing|ling)?|reconcil(?:e|ed|ing)|built|build|creat(?:e|ed|ing)|compil(?:e|ed|ing)|automat(?:e|ed|ing)|develop(?:ed|ing)?|streamlin(?:e|ed|ing)|us(?:e|ed|ing)|clean(?:ed|ing)?|identif(?:y|ied|ying)|summari[sz](?:e|ed|ing)|forecast(?:ed|ing)?|track(?:ed|ing)?|monitor(?:ed|ing)?|validat(?:e|ed|ing)",
+      "task": "analy[sz](?:e|ed|ing)|analys(?:is|es)|model(?:s|ed|led|ing|ling)?|reconcil(?:e|ed|ing|iation)|compar(?:e|ed|ing|ison)|forecast(?:s|ed|ing)?|variances?|trends?|anomal(?:y|ies)|pivottables?|pivot tables?|xlookup|vlookup|formulas?|report(?:s|ing)?|workbooks?|metrics?"
+    },
+    {
+      "id": "dashboard_reporting",
+      "label": "Dashboard reporting",
+      "weight": 20,
+      "mandatory": false,
+      "description": "Build or maintain dashboards and recurring visual reporting.",
+      "aliases": [
+        "dashboard",
+        "dashboards",
+        "power bi",
+        "tableau",
+        "looker",
+        "looker studio",
+        "google data studio",
+        "metabase",
+        "sisense",
+        "qlik",
+        "qlikview",
+        "cognos",
+        "domo",
+        "microstrategy",
+        "visualization",
+        "visualizations",
+        "visualisation",
+        "visualisations"
+      ],
+      "action": "built|build|creat(?:e|ed|ing)|develop(?:ed|ing)?|deploy(?:ed|ing)?|design(?:ed|ing)?|maintain(?:ed|ing)?|publish(?:ed|ing)?|automat(?:e|ed|ing)|integrat(?:e|ed|ing)|produc(?:e|ed|ing)|implement(?:ed|ing)?|generat(?:e|ed|ing)|visuali[sz](?:e|ed|ing)|updat(?:e|ed|ing)|us(?:e|ed|ing)",
+      "task": "dashboards?|reports?|reporting|visuali[sz]ations?|views?|kpis?|scorecards?|metrics?|charts?"
+    },
+    {
+      "id": "data_validation",
+      "label": "Data cleaning and validation",
+      "weight": 15,
+      "mandatory": false,
+      "description": "Clean data, resolve discrepancies, or validate figures and source records.",
+      "aliases": [
+        "data quality",
+        "data cleaning",
+        "validation",
+        "validated",
+        "reconciled",
+        "reconciliation",
+        "cleaned",
+        "removed duplicates",
+        "deduplicated",
+        "discrepancies",
+        "inconsistencies",
+        "quality checks",
+        "data checks",
+        "tie-outs"
+      ],
+      "action": "clean(?:ed|ing)?|validat(?:e|ed|ing)|reconcil(?:e|ed|ing)|deduplicat(?:e|ed|ing)|remov(?:e|ed|ing)|implement(?:ed|ing)?|review(?:ed|ing)?|identif(?:y|ied|ying)|resolv(?:e|ed|ing)|standardiz(?:e|ed|ing)|standardis(?:e|ed|ing)|audit(?:ed|ing)?|verif(?:y|ied|ying)|automat(?:e|ed|ing)|monitor(?:ed|ing)?|profil(?:e|ed|ing)|us(?:e|ed|ing)|strengthen(?:ed|ing)?",
+      "task": "data(?:sets?)?|records?|files?|fields?|totals?|inputs?|extracts?|discrepancies|inconsistencies|duplicates?|transactions?|reports?|checks?|source|entries|across|reconcil(?:e|ed|ing|iation)"
+    },
+    {
+      "id": "communicating_findings",
+      "label": "Communicating findings",
+      "weight": 10,
+      "mandatory": false,
+      "description": "Explain trends or recommendations to people who use the analysis.",
+      "aliases": [
+        "findings",
+        "insights",
+        "trends",
+        "readouts",
+        "recommendations",
+        "anomalies",
+        "data storytelling",
+        "data-driven reports",
+        "analysis results",
+        "analytics results",
+        "variance",
+        "results",
+        "summaries"
+      ],
+      "action": "present(?:ed|ing)?|explain(?:ed|ing)?|communicat(?:e|ed|ing)|summari[sz](?:e|ed|ing)|brief(?:ed|ing)?|synthesi[sz](?:e|ed|ing)|deliver(?:ed|ing)?|translat(?:e|ed|ing)|advis(?:e|ed|ing)|report(?:ed|ing)?|shar(?:e|ed|ing)|prepar(?:e|ed|ing)|recommend(?:ed|ing)?",
+      "task": "stakeholders?|leadership|managers?|partners?|teams?|clients?|customers?|executives?|directors?|board|operations|reviews?|decision(?:s|-making)?|management|leaders?|audiences?"
+    }
+  ]
+}

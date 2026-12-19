@@ -1,0 +1,758 @@
+﻿Method,Candidate,Criterion,Review outcome,Reference credit,Reference page,Reference excerpt fragment,Method credit,Method status,Method page,Exact method excerpt,Method evidence basis
+Rules,R2-004,SQL for reporting,Exact,1,Page 1,Optimized data retrieval in Microsoft Azure SQL Data Warehouse,1,Supported,Page 1,"Optimized data retrieval in Microsoft Azure SQL Data Warehouse,
+achieving a 71% reduction in query response times.",
+Rules,R2-004,Excel analysis,Exact,0,,,0,Unresolved,,,
+Rules,R2-004,Dashboard reporting,Exact,1,Page 1,Created real-time dashboards using Google Data Studio,1,Supported,Page 1,"Developed advanced data visualizations in QlikView, which
+resulted in a 74% improvement in data accessibility.",
+Rules,R2-004,Data cleaning and validation,Exact,1,Page 1,"Performed data quality assessments, identifying and rectifying data anomalies",1,Supported,Page 1,"Performed data quality assessments, identifying and rectifying
+data anomalies, resulting in a 74% increase in data reliability.
+Junior System Analyst
+Comcast
+Philadelphia, PA | 2012 - 2015",
+Rules,R2-004,Communicating findings,Exact,0,,,0,Mention only,Page 1,"Created real-time dashboards using Google Data Studio, leading
+to a 44% increase in user engagement and data-driven insights.",
+Rules,R2-001,SQL for reporting,Undercredit,1,Page 1,Constructed 60+ SQL statements to use with new dimensions and measures,0.5,Partial,Page 1,"Constructed 60+ SQL statements to use with new dimensions and
+measures",
+Rules,R2-001,Excel analysis,Exact,0,,,0,Mention only,Page 1,"Business Management
+Statistical Analysis
+SQL
+Looker
+Tableau
+Excel
+Written and Oral Communication
+Creative Problem Solving
+Attention to Detail",
+Rules,R2-001,Dashboard reporting,Exact,1,Page 1,Built 25+ dashboards and reports,1,Supported,Page 1,"Built 25+ dashboards and reports, illustrating the fall-out rate of
+customers engaged in a product purchase funnel
+Junior Business Intelligence Analyst
+Integra Partners
+July 2014 - January 2018 New York, NY",
+Rules,R2-001,Data cleaning and validation,Exact,1,Page 1,Defined and validated data by working with 13 business partners,1,Supported,Page 1,"Discovered data stories and insights and presented ﬁndings to 12
+executive team members
+Deﬁned and validated data by working with 13 business partners to
+ensure data quality",
+Rules,R2-001,Communicating findings,Exact,1,Page 1,presented findings to 12 executive team members,1,Supported,Page 1,"Discovered data stories and insights and presented ﬁndings to 12
+executive team members
+Deﬁned and validated data by working with 13 business partners to
+ensure data quality",
+Rules,R2-014,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Rules,R2-014,Excel analysis,Exact,1,Page 1,Used MS Excel for sales data analysis,1,Supported,Page 1,"Reconciled ﬁnancial transactions with QuickBooks,
+reducing discrepancies by 8%
+Used MS Excel for sales data analysis, identifying product
+categories that drove an additional $3M in revenue",
+Rules,R2-014,Dashboard reporting,Exact,1,Page 1,Built eight dashboards using IBM Cognos Analytics,1,Supported,Page 1,"Built eight dashboards using IBM Cognos Analytics to
+monitor ﬁnancial KPIs and enhance reporting accuracy",
+Rules,R2-014,Data cleaning and validation,Exact,1,Page 1,Reconciled financial transactions with QuickBooks,1,Supported,Page 1,"Reconciled ﬁnancial transactions with QuickBooks,
+reducing discrepancies by 8%
+Used MS Excel for sales data analysis, identifying product
+categories that drove an additional $3M in revenue",
+Rules,R2-014,Communicating findings,Undercredit,0.5,Page 1,Crafted two comprehensive reports on Tableau per month,0,Mention only,Page 1,"Formulated 2 ﬁnancial models in Adaptive Insights
+Financial Analyst Intern
+The TJX Companies
+2017 - 2018 Boston, MA",
+Rules,R2-003,SQL for reporting,Overcredit,0.5,Page 1,Implemented advanced data modeling techniques with Snowflake,1,Supported,Page 1,"Implemented advanced data modeling techniques with
+Snowﬂake, which reduced report generation time by 29%.",
+Rules,R2-003,Excel analysis,Exact,0,,,0,Unresolved,,,
+Rules,R2-003,Dashboard reporting,Exact,1,Page 1,Utilized Microsoft Power BI to develop comprehensive interactive dashboards,1,Supported,Page 1,"Utilized Microsoft Power BI to develop comprehensive
+interactive dashboards, resulting in a 44% increase in data
+accessibility.",
+Rules,R2-003,Data cleaning and validation,Exact,0.5,Page 1,"Assisted in data analysis tasks, including data cleansing and transformation",0.5,Partial,Page 1,"Collaborated to implement automated data validation scripts,
+which reduced data validation time by 17%.
+Business Intelligence Analyst
+KEVIN MITCHELL",
+Rules,R2-003,Communicating findings,Exact,0,,,0,Unresolved,,,
+Rules,R2-005,SQL for reporting,Overcredit,0.5,Page 1,Managed and optimized Google BigQuery,1,Supported,Page 1,"Managed and optimized Google BigQuery, leading to a 77% reduction in query response times.",
+Rules,R2-005,Excel analysis,Exact,0,,,0,Unresolved,,,
+Rules,R2-005,Dashboard reporting,Exact,1,Page 1,Developed interactive data visualizations using D3.js,1,Supported,Page 1,"Developed interactive data visualizations using D3.js, which improved user engagement by 78%.",
+Rules,R2-005,Data cleaning and validation,Undercredit,0.5,Page 1,Assisted in data quality assessments and cleansing,0,Mention only,Page 1,"Assisted in data quality assessments and cleansing, enhancing data accuracy and reducing errors by
+31%.",
+Rules,R2-005,Communicating findings,Exact,0,,,0,Mention only,Page 1,"Conducted data analysis using IBM Watson Analytics, uncovering insights that contributed to a 54%
+increase in sales conversion rates.",
+Rules,R2-007,SQL for reporting,Exact,1,Page 1,Analyzed gas production trends on Snowflake,1,Supported,Page 1,"Analyzed gas production trends on Snowﬂake, helping the
+team allocate 3 more resources efﬁciently.",
+Rules,R2-007,Excel analysis,Exact,0,,,0,Unresolved,,,
+Rules,R2-007,Dashboard reporting,Exact,1,Page 1,Built Google BigQuery dashboards,1,Supported,Page 1,"Built Google BigQuery dashboards for real-time supply
+chain insights, reducing time to identify bottlenecks by 3
+days.",
+Rules,R2-007,Data cleaning and validation,Undercredit,0.5,Page 1,eliminating 43% of data errors found in manually-created reports,0,Unresolved,,,
+Rules,R2-007,Communicating findings,Undercredit,1,Page 1,Provided season-based Greenplum insights to senior sales employees,0,Mention only,Page 1,"Built Google BigQuery dashboards for real-time supply
+chain insights, reducing time to identify bottlenecks by 3
+days.",
+Rules,R2-012,SQL for reporting,Undercredit,0.5,Page 1,Managed the integration of Snowflake into cost accounting processes,0,Mention only,Page 1,"Managed the integration of Snowﬂake into cost accounting processes,
+enhancing data consolidation speed by 27% and saving 19 hours in
+ﬁnancial reporting per quarter",
+Rules,R2-012,Excel analysis,Undercredit,1,Page 1,Authored detailed financial summaries with Excel,0,Mention only,Page 1,"Led the integration of Microsoft Excel into cost accounting practices,
+reducing manual data entry errors by 23%
+Junior Accountant
+Noblesville Schools
+2016 - 2019 Noblesville, IN",
+Rules,R2-012,Dashboard reporting,Overcredit,0.5,Page 1,Expanded the use of Tableau for financial analytics,1,Supported,Page 1,"Expanded the use of Tableau for ﬁnancial analytics, which increased
+data visualization capabilities by 43%",
+Rules,R2-012,Data cleaning and validation,Exact,1,Page 1,Systematized reconciliation using Workiva Wdesk,1,Supported,Page 1,"Systematized reconciliation using Workiva Wdesk, improving workﬂow
+efﬁciency by 28% and reducing discrepancies by $50,287 over a year
+Cost Accountant
+Cummins Filtration
+2019 - 2023 Columbus, IN",
+Rules,R2-012,Communicating findings,Undercredit,0.5,Page 1,Authored detailed financial summaries with Excel for transparency and better budget management,0,Mention only,Page 1,"Authored detailed ﬁnancial summaries with Excel for transparency and
+better budget management, saving the district $70,876 per year",
+Rules,R2-022,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Rules,R2-022,Excel analysis,Exact,0,,,0,Unresolved,,,
+Rules,R2-022,Dashboard reporting,Exact,1,Page 1,Utilized Tableau to create visual reports on record retrieval efficiency,1,Supported,Page 1,"Utilized Tableau to create visual reports on record retrieval
+efﬁciency, reducing document handling delays by 9%",
+Rules,R2-022,Data cleaning and validation,Exact,1,Page 1,Evaluated record discrepancies in Waystar,1,Supported,Page 1,"Evaluated record discrepancies in Waystar’s billing reports,
+resolving 12% of missing claims and saving the
+department $36K per year",
+Rules,R2-022,Communicating findings,Exact,0,,,0,Unresolved,,,
+Rules,R2-006,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Rules,R2-006,Excel analysis,Exact,0,,,0,Unresolved,,,
+Rules,R2-006,Dashboard reporting,Exact,1,Page 1,Designed Sisense dashboards to view inventory trends,1,Supported,Page 1,"Designed Sisense dashboards to view inventory trends and
+provide timely replenishment updates to retail associates,
+preventing 17 stockouts across 9 Nordstrom stores.",
+Rules,R2-006,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+Rules,R2-006,Communicating findings,Exact,1,Page 1,Reported underperforming regions found on QlikView analysis,1,Supported,Page 1,"Introduced Domo to leverage AI-generated insights,
+allowing the sales team to access consumer behavior data 4
+days quicker.
+Reporting Analyst
+Costco Wholesale
+2017 - 2020 Seattle, WA",
+Rules,R2-008,SQL for reporting,Exact,1,Page 1,Used PostgreSQL for patient demographic analysis,1,Supported,Page 1,"Developed a framework for tracking Zimmer Biomet’s HIPAA
+regulatory compliance, lowering non-compliance incidents by
+18%.
+Business Operations Analyst
+CNO Financial Group
+2019 - 2022 Carmel, IN
+Held data audits using SQLite for double-checking annual
+ﬁnancial records, expediting the average audit time by 51
+minutes.",
+Rules,R2-008,Excel analysis,Exact,0,,,0,Unresolved,,,
+Rules,R2-008,Dashboard reporting,Undercredit,1,Page 1,Built 3 Google Cloud SQL dashboards,0,Mention only,Page 1,"Built 3 Google Cloud SQL dashboards for learning the latest
+healthcare market demands, resulting in a 14% increase in
+successful orthopedics product launches. 
+Used PostgreSQL for patient demographic analysis, improving
+the accuracy of targeted health programs by 26%.",
+Rules,R2-008,Data cleaning and validation,Undercredit,1,Page 1,Held data audits using SQLite for double-checking annual financial records,0,Unresolved,,,
+Rules,R2-008,Communicating findings,Undercredit,1,Page 1,convey expansion opportunities to executives,0,Unresolved,,,
+Rules,R2-016,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Rules,R2-016,Excel analysis,Undercredit,1,Page 1,Designed comprehensive financial models in Excel,0,Mention only,Page 1,"Microsoft Excel
+Argus Enterprise
+CoStar
+Tableau
+Yardi Voyager
+Reonomy
+S&P Capital IQ
+Real Capital Analytics
+Buildium
+QuickBooks",
+Rules,R2-016,Dashboard reporting,Exact,1,Page 1,preparation of quarterly financial reports using Tableau,1,Supported,Page 1,"Spearheaded the preparation of quarterly ﬁnancial reports
+using Tableau, reducing report generation time by four days",
+Rules,R2-016,Data cleaning and validation,Undercredit,0.5,Page 1,Formulated detailed lease audit reports for clients,0,Unresolved,,,
+Rules,R2-016,Communicating findings,Undercredit,0.5,Page 1,Formulated detailed lease audit reports for clients,0,Mention only,Page 1,"Analyzed market trends in CoStar to identify 8 key
+opportunities, boosting potential acquisitions by 6%",
+Rules,R2-010,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Rules,R2-010,Excel analysis,Exact,0,,,0,Unresolved,,,
+Rules,R2-010,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+Rules,R2-010,Data cleaning and validation,Undercredit,0.5,Page 1,Worked with 3 internal teams to conduct monthly budget audits,0,Unresolved,,,
+Rules,R2-010,Communicating findings,Exact,1,Page 1,Developed and delivered 30+ management reports to communicate key trends and opportunities,1,Supported,Page 1,"Developed and delivered 30+ management reports to communicate
+key trends and opportunities
+Deﬁned and reﬁned 23 driver-based forecasts by developing a deep
+understanding of global compensation",
+Rules,R2-009,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Rules,R2-009,Excel analysis,Exact,0,,,0,Mention only,Page 1,"MS Excel
+Original Research
+Budget Development
+Project Management
+Data Analysis
+M&A",
+Rules,R2-009,Dashboard reporting,Undercredit,1,Page 1,"Designed and created weekly and monthly comprehensive spending reports, abstracts, and charts",0,Unresolved,,,
+Rules,R2-009,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+Rules,R2-009,Communicating findings,Undercredit,1,Page 1,contributed findings to management,0.5,Partial,Page 1,"· Update daily cash position through analysis, investigation, and
+reporting on key movements and trends in the P&L lines.",
+Rules,R2-011,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Rules,R2-011,Excel analysis,Exact,0,,,0,Unresolved,,,
+Rules,R2-011,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+Rules,R2-011,Data cleaning and validation,Undercredit,0.5,Page 1,Maintained a balanced cash drawer by reconciling transactions,0,Unresolved,,,
+Rules,R2-011,Communicating findings,Undercredit,1,Page 1,Presented strategic findings informed by MATLAB,0.5,Partial,Page 1,"Presented strategic ﬁndings informed by MATLAB on market trends and industry forecasts to a class of 44
+students.",
+Rules,R2-013,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Rules,R2-013,Excel analysis,Exact,0,,,0,Unresolved,,,
+Rules,R2-013,Dashboard reporting,Undercredit,1,Page 1,"monthly spending reports, abstracts, and charts",0,Unresolved,,,
+Rules,R2-013,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+Rules,R2-013,Communicating findings,Undercredit,1,Page 1,strategic long-range planning recommendations for management,0.5,Partial,Page 1,"· Updated daily cash position through analysis, investigation,
+and reporting on key movements and trends in the proﬁt
+and loss lines, increasing earnings by 25%
+Junior Financial Analyst
+AlohaCare
+November 2019 - December 2020 Honolulu, HI",
+Rules,R2-018,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Rules,R2-018,Excel analysis,Exact,0,,,0,Unresolved,,,
+Rules,R2-018,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+Rules,R2-018,Data cleaning and validation,Undercredit,0.5,Page 1,Verified 20+ patient charts and documents daily,0,Unresolved,,,
+Rules,R2-018,Communicating findings,Overcredit,0,,,0.5,Partial,Page 1,"Communicated with patients regarding upcoming appointments,
+test results, and physician availability",
+Rules,R2-002,SQL for reporting,Undercredit,0.5,Page 1,Managed and maintained Oracle Database for reporting purposes,0,Unresolved,,,
+Rules,R2-002,Excel analysis,Exact,0,,,0,Unresolved,,,
+Rules,R2-002,Dashboard reporting,Undercredit,0.5,Page 1,Implemented complex data models and reports in Salesforce,0,Mention only,Page 1,"Tableau
+Microsoft Power BI
+Amazon Redshift
+Talend
+Erwin Data Modeler
+R
+TensorFlow
+Oracle Database
+Apache Kafka
+Microsoft Teams",
+Rules,R2-002,Data cleaning and validation,Undercredit,0.5,Page 1,"Enacted data governance policies and procedures, ensuring data quality",0,Mention only,Page 1,"Enacted data governance policies and procedures, ensuring
+data quality and compliance with industry standards.",
+Rules,R2-002,Communicating findings,Exact,0,,,0,Mention only,Page 1,"Conducted advanced statistical analysis using R to uncover
+insights that contributed to a 12% increase in sales
+conversion rates.",
+Rules,R2-015,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Rules,R2-015,Excel analysis,Exact,0,,,0,Unresolved,,,
+Rules,R2-015,Dashboard reporting,Undercredit,0.5,Page 1,Employed Palantir to map complex financial crime networks,0,Unresolved,,,
+Rules,R2-015,Data cleaning and validation,Undercredit,0.5,Page 1,Implemented new data classification in Oracle Financial Services,0,Unresolved,,,
+Rules,R2-015,Communicating findings,Exact,0,,,0,Unresolved,,,
+Rules,R2-017,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Rules,R2-017,Excel analysis,Exact,0,,,0,Unresolved,,,
+Rules,R2-017,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+Rules,R2-017,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+Rules,R2-017,Communicating findings,Exact,0,,,0,Unresolved,,,
+Rules,R2-019,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Rules,R2-019,Excel analysis,Exact,0,,,0,Unresolved,,,
+Rules,R2-019,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+Rules,R2-019,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+Rules,R2-019,Communicating findings,Exact,0,,,0,Unresolved,,,
+Rules,R2-020,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Rules,R2-020,Excel analysis,Exact,0,,,0,Unresolved,,,
+Rules,R2-020,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+Rules,R2-020,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+Rules,R2-020,Communicating findings,Exact,0,,,0,Unresolved,,,
+Rules,R2-021,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Rules,R2-021,Excel analysis,Exact,0,,,0,Unresolved,,,
+Rules,R2-021,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+Rules,R2-021,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+Rules,R2-021,Communicating findings,Undercredit,0.5,Page 1,Prepared and presented bi-annual customer service reports to 21 executives and stakeholders,0,Unresolved,,,
+Rules,R2-023,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Rules,R2-023,Excel analysis,Exact,0,,,0,Unresolved,,,
+Rules,R2-023,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+Rules,R2-023,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+Rules,R2-023,Communicating findings,Undercredit,0.5,Page 1,Identified and wrote 4 annual reports around operating errors,0,Unresolved,,,
+Rules,R2-024,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Rules,R2-024,Excel analysis,Exact,0,,,0,Unresolved,,,
+Rules,R2-024,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+Rules,R2-024,Data cleaning and validation,Undercredit,0.5,Page 1,"Balanced cash drawers, ATMs, and receipts",0,Unresolved,,,
+Rules,R2-024,Communicating findings,Undercredit,0.5,Page 1,Tracked expenses and suggested improvements to management,0,Unresolved,,,
+AI,R2-008,SQL for reporting,Exact,1,Page 1,Used PostgreSQL for patient demographic analysis,1,Supported,Page 1,"Developed a framework for tracking Zimmer Biomet’s HIPAA
+regulatory compliance, lowering non-compliance incidents by
+18%.
+Business Operations Analyst
+CNO Financial Group
+2019 - 2022 Carmel, IN
+Held data audits using SQLite for double-checking annual
+ﬁnancial records, expediting the average audit time by 51
+minutes.",
+AI,R2-008,Excel analysis,Exact,0,,,0,Unresolved,,,
+AI,R2-008,Dashboard reporting,Exact,1,Page 1,Built 3 Google Cloud SQL dashboards,1,Supported,Page 1,"Created IBM Db2 reports to display monthly sales growth,
+improving revenue visibility for 3 departments.",
+AI,R2-008,Data cleaning and validation,Undercredit,1,Page 1,Held data audits using SQLite for double-checking annual financial records,0,Unresolved,,,
+AI,R2-008,Communicating findings,Undercredit,1,Page 1,convey expansion opportunities to executives,0,Unresolved,,,
+AI,R2-001,SQL for reporting,Undercredit,1,Page 1,Constructed 60+ SQL statements to use with new dimensions and measures,0,Unresolved,,,
+AI,R2-001,Excel analysis,Exact,0,,,0,Unresolved,,,
+AI,R2-001,Dashboard reporting,Exact,1,Page 1,Built 25+ dashboards and reports,1,Supported,Page 1,"Built 25+ dashboards and reports, illustrating the fall-out rate of
+customers engaged in a product purchase funnel
+Junior Business Intelligence Analyst
+Integra Partners
+July 2014 - January 2018 New York, NY",
+AI,R2-001,Data cleaning and validation,Undercredit,1,Page 1,Defined and validated data by working with 13 business partners,0,Unresolved,,,
+AI,R2-001,Communicating findings,Exact,1,Page 1,presented findings to 12 executive team members,1,Supported,Page 1,"Discovered data stories and insights and presented ﬁndings to 12
+executive team members",
+AI,R2-016,SQL for reporting,Exact,0,,,0,Unresolved,,,
+AI,R2-016,Excel analysis,Undercredit,1,Page 1,Designed comprehensive financial models in Excel,0,Unresolved,,,
+AI,R2-016,Dashboard reporting,Exact,1,Page 1,preparation of quarterly financial reports using Tableau,1,Supported,Page 1,"Spearheaded the preparation of quarterly ﬁnancial reports
+using Tableau, reducing report generation time by four days",
+AI,R2-016,Data cleaning and validation,Undercredit,0.5,Page 1,Formulated detailed lease audit reports for clients,0,Unresolved,,,
+AI,R2-016,Communicating findings,Overcredit,0.5,Page 1,Formulated detailed lease audit reports for clients,1,Supported,Page 1,"Formulated detailed lease audit reports for clients, aiding
+the discovery of $32,460+ in potential savings",
+AI,R2-012,SQL for reporting,Undercredit,0.5,Page 1,Managed the integration of Snowflake into cost accounting processes,0,Unresolved,,,
+AI,R2-012,Excel analysis,Undercredit,1,Page 1,Authored detailed financial summaries with Excel,0.5,Partial,Page 1,"Led the integration of Microsoft Excel into cost accounting practices,
+reducing manual data entry errors by 23%
+Junior Accountant
+Noblesville Schools
+2016 - 2019 Noblesville, IN",
+AI,R2-012,Dashboard reporting,Exact,0.5,Page 1,Expanded the use of Tableau for financial analytics,0.5,Partial,Page 1,"Led the integration of Microsoft Excel into cost accounting practices,
+reducing manual data entry errors by 23%
+Junior Accountant
+Noblesville Schools
+2016 - 2019 Noblesville, IN",
+AI,R2-012,Data cleaning and validation,Undercredit,1,Page 1,Systematized reconciliation using Workiva Wdesk,0,Unresolved,,,
+AI,R2-012,Communicating findings,Undercredit,0.5,Page 1,Authored detailed financial summaries with Excel for transparency and better budget management,0,Unresolved,,,
+AI,R2-006,SQL for reporting,Exact,0,,,0,Unresolved,,,
+AI,R2-006,Excel analysis,Exact,0,,,0,Unresolved,,,
+AI,R2-006,Dashboard reporting,Exact,1,Page 1,Designed Sisense dashboards to view inventory trends,1,Supported,Page 1,"Designed Sisense dashboards to view inventory trends and
+provide timely replenishment updates to retail associates,
+preventing 17 stockouts across 9 Nordstrom stores.",
+AI,R2-006,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+AI,R2-006,Communicating findings,Undercredit,1,Page 1,Reported underperforming regions found on QlikView analysis,0,Unresolved,,,
+AI,R2-007,SQL for reporting,Undercredit,1,Page 1,Analyzed gas production trends on Snowflake,0,Unresolved,,,
+AI,R2-007,Excel analysis,Exact,0,,,0,Unresolved,,,
+AI,R2-007,Dashboard reporting,Undercredit,1,Page 1,Built Google BigQuery dashboards,0.5,Partial,Page 1,"Customized customer journey heatmaps to learn repetitive
+pain points, mitigating drop-off rates by 24%.",
+AI,R2-007,Data cleaning and validation,Undercredit,0.5,Page 1,eliminating 43% of data errors found in manually-created reports,0,Unresolved,,,
+AI,R2-007,Communicating findings,Exact,1,Page 1,Provided season-based Greenplum insights to senior sales employees,1,Supported,Page 1,"Provided season-based Greenplum insights to senior sales
+employees, ensuring the company met 97% of all B2B
+demands during peak months.
+Marketing Data Analyst
+Shell
+2015 - 2018 / Houston, TX",
+AI,R2-022,SQL for reporting,Exact,0,,,0,Unresolved,,,
+AI,R2-022,Excel analysis,Exact,0,,,0,Unresolved,,,
+AI,R2-022,Dashboard reporting,Exact,1,Page 1,Utilized Tableau to create visual reports on record retrieval efficiency,1,Supported,Page 1,"Utilized Tableau to create visual reports on record retrieval
+efﬁciency, reducing document handling delays by 9%",
+AI,R2-022,Data cleaning and validation,Undercredit,1,Page 1,Evaluated record discrepancies in Waystar,0,Unresolved,,,
+AI,R2-022,Communicating findings,Exact,0,,,0,Unresolved,,,
+AI,R2-005,SQL for reporting,Undercredit,0.5,Page 1,Managed and optimized Google BigQuery,0,Unresolved,,,
+AI,R2-005,Excel analysis,Exact,0,,,0,Unresolved,,,
+AI,R2-005,Dashboard reporting,Undercredit,1,Page 1,Developed interactive data visualizations using D3.js,0,Unresolved,,,
+AI,R2-005,Data cleaning and validation,Overcredit,0.5,Page 1,Assisted in data quality assessments and cleansing,1,Supported,Page 1,"Assisted in data quality assessments and cleansing, enhancing data accuracy and reducing errors by
+31%.",
+AI,R2-005,Communicating findings,Exact,0,,,0,Unresolved,,,
+AI,R2-002,SQL for reporting,Undercredit,0.5,Page 1,Managed and maintained Oracle Database for reporting purposes,0,Unresolved,,,
+AI,R2-002,Excel analysis,Exact,0,,,0,Unresolved,,,
+AI,R2-002,Dashboard reporting,Exact,0.5,Page 1,Implemented complex data models and reports in Salesforce,0.5,Partial,Page 1,"Led in-depth training sessions for team members, improving
+Tableau proﬁciency across the department by 51%.",
+AI,R2-002,Data cleaning and validation,Undercredit,0.5,Page 1,"Enacted data governance policies and procedures, ensuring data quality",0,Unresolved,,,
+AI,R2-002,Communicating findings,Exact,0,,,0,Unresolved,,,
+AI,R2-003,SQL for reporting,Undercredit,0.5,Page 1,Implemented advanced data modeling techniques with Snowflake,0,Unresolved,,,
+AI,R2-003,Excel analysis,Exact,0,,,0,Unresolved,,,
+AI,R2-003,Dashboard reporting,Undercredit,1,Page 1,Utilized Microsoft Power BI to develop comprehensive interactive dashboards,0.5,Partial,Page 1,"Worked with cross-functional teams on IBM Data Architect to
+optimize data architecture, which resulted in a 72% reduction
+data storage costs.
+BI Report Developer
+Home Depot
+2016 - 2019 / Atlanta, GA",
+AI,R2-003,Data cleaning and validation,Undercredit,0.5,Page 1,"Assisted in data analysis tasks, including data cleansing and transformation",0,Unresolved,,,
+AI,R2-003,Communicating findings,Exact,0,,,0,Unresolved,,,
+AI,R2-011,SQL for reporting,Exact,0,,,0,Unresolved,,,
+AI,R2-011,Excel analysis,Exact,0,,,0,Unresolved,,,
+AI,R2-011,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+AI,R2-011,Data cleaning and validation,Undercredit,0.5,Page 1,Maintained a balanced cash drawer by reconciling transactions,0,Unresolved,,,
+AI,R2-011,Communicating findings,Exact,1,Page 1,Presented strategic findings informed by MATLAB,1,Supported,Page 1,"Presented strategic ﬁndings informed by MATLAB on market trends and industry forecasts to a class of 44
+students.",
+AI,R2-018,SQL for reporting,Exact,0,,,0,Unresolved,,,
+AI,R2-018,Excel analysis,Exact,0,,,0,Unresolved,,,
+AI,R2-018,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+AI,R2-018,Data cleaning and validation,Undercredit,0.5,Page 1,Verified 20+ patient charts and documents daily,0,Unresolved,,,
+AI,R2-018,Communicating findings,Overcredit,0,,,1,Supported,Page 1,"Communicated with patients regarding upcoming appointments,
+test results, and physician availability",
+AI,R2-021,SQL for reporting,Exact,0,,,0,Unresolved,,,
+AI,R2-021,Excel analysis,Exact,0,,,0,Unresolved,,,
+AI,R2-021,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+AI,R2-021,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+AI,R2-021,Communicating findings,Overcredit,0.5,Page 1,Prepared and presented bi-annual customer service reports to 21 executives and stakeholders,1,Supported,Page 1,Prepared and presented bi-annual customer service reports to 21 executives and stakeholders,
+AI,R2-004,SQL for reporting,Undercredit,1,Page 1,Optimized data retrieval in Microsoft Azure SQL Data Warehouse,0,Unresolved,,,
+AI,R2-004,Excel analysis,Exact,0,,,0,Unresolved,,,
+AI,R2-004,Dashboard reporting,Undercredit,1,Page 1,Created real-time dashboards using Google Data Studio,0,Unresolved,,,
+AI,R2-004,Data cleaning and validation,Undercredit,1,Page 1,"Performed data quality assessments, identifying and rectifying data anomalies",0,Unresolved,,,
+AI,R2-004,Communicating findings,Exact,0,,,0,Unresolved,,,
+AI,R2-009,SQL for reporting,Exact,0,,,0,Unresolved,,,
+AI,R2-009,Excel analysis,Exact,0,,,0,Unresolved,,,
+AI,R2-009,Dashboard reporting,Undercredit,1,Page 1,"Designed and created weekly and monthly comprehensive spending reports, abstracts, and charts",0,Unresolved,,,
+AI,R2-009,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+AI,R2-009,Communicating findings,Undercredit,1,Page 1,contributed findings to management,0,Unresolved,,,
+AI,R2-010,SQL for reporting,Exact,0,,,0,Unresolved,,,
+AI,R2-010,Excel analysis,Exact,0,,,0,Unresolved,,,
+AI,R2-010,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+AI,R2-010,Data cleaning and validation,Undercredit,0.5,Page 1,Worked with 3 internal teams to conduct monthly budget audits,0,Unresolved,,,
+AI,R2-010,Communicating findings,Undercredit,1,Page 1,Developed and delivered 30+ management reports to communicate key trends and opportunities,0,Unresolved,,,
+AI,R2-013,SQL for reporting,Exact,0,,,0,Unresolved,,,
+AI,R2-013,Excel analysis,Exact,0,,,0,Unresolved,,,
+AI,R2-013,Dashboard reporting,Undercredit,1,Page 1,"monthly spending reports, abstracts, and charts",0,Unresolved,,,
+AI,R2-013,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+AI,R2-013,Communicating findings,Undercredit,1,Page 1,strategic long-range planning recommendations for management,0,Unresolved,,,
+AI,R2-014,SQL for reporting,Exact,0,,,0,Unresolved,,,
+AI,R2-014,Excel analysis,Undercredit,1,Page 1,Used MS Excel for sales data analysis,0,Unresolved,,,
+AI,R2-014,Dashboard reporting,Undercredit,1,Page 1,Built eight dashboards using IBM Cognos Analytics,0,Unresolved,,,
+AI,R2-014,Data cleaning and validation,Undercredit,1,Page 1,Reconciled financial transactions with QuickBooks,0,Unresolved,,,
+AI,R2-014,Communicating findings,Undercredit,0.5,Page 1,Crafted two comprehensive reports on Tableau per month,0,Unresolved,,,
+AI,R2-015,SQL for reporting,Exact,0,,,0,Unresolved,,,
+AI,R2-015,Excel analysis,Exact,0,,,0,Unresolved,,,
+AI,R2-015,Dashboard reporting,Undercredit,0.5,Page 1,Employed Palantir to map complex financial crime networks,0,Unresolved,,,
+AI,R2-015,Data cleaning and validation,Undercredit,0.5,Page 1,Implemented new data classification in Oracle Financial Services,0,Unresolved,,,
+AI,R2-015,Communicating findings,Exact,0,,,0,Unresolved,,,
+AI,R2-017,SQL for reporting,Exact,0,,,0,Unresolved,,,
+AI,R2-017,Excel analysis,Exact,0,,,0,Unresolved,,,
+AI,R2-017,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+AI,R2-017,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+AI,R2-017,Communicating findings,Exact,0,,,0,Unresolved,,,
+AI,R2-019,SQL for reporting,Exact,0,,,0,Unresolved,,,
+AI,R2-019,Excel analysis,Exact,0,,,0,Unresolved,,,
+AI,R2-019,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+AI,R2-019,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+AI,R2-019,Communicating findings,Exact,0,,,0,Unresolved,,,
+AI,R2-020,SQL for reporting,Exact,0,,,0,Unresolved,,,
+AI,R2-020,Excel analysis,Exact,0,,,0,Unresolved,,,
+AI,R2-020,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+AI,R2-020,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+AI,R2-020,Communicating findings,Exact,0,,,0,Unresolved,,,
+AI,R2-023,SQL for reporting,Exact,0,,,0,Unresolved,,,
+AI,R2-023,Excel analysis,Exact,0,,,0,Unresolved,,,
+AI,R2-023,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+AI,R2-023,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+AI,R2-023,Communicating findings,Undercredit,0.5,Page 1,Identified and wrote 4 annual reports around operating errors,0,Unresolved,,,
+AI,R2-024,SQL for reporting,Exact,0,,,0,Unresolved,,,
+AI,R2-024,Excel analysis,Exact,0,,,0,Unresolved,,,
+AI,R2-024,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+AI,R2-024,Data cleaning and validation,Undercredit,0.5,Page 1,"Balanced cash drawers, ATMs, and receipts",0,Unresolved,,,
+AI,R2-024,Communicating findings,Undercredit,0.5,Page 1,Tracked expenses and suggested improvements to management,0,Unresolved,,,
+Prior hybrid,R2-014,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-014,Excel analysis,Exact,1,Page 1,Used MS Excel for sales data analysis,1,Supported,Page 1,"Used MS Excel for sales data analysis, identifying product
+categories that drove an additional $3M in revenue",Criterion-specific rule
+Prior hybrid,R2-014,Dashboard reporting,Exact,1,Page 1,Built eight dashboards using IBM Cognos Analytics,1,Supported,Page 1,"Built eight dashboards using IBM Cognos Analytics to
+monitor ﬁnancial KPIs and enhance reporting accuracy",Criterion-specific rule
+Prior hybrid,R2-014,Data cleaning and validation,Exact,1,Page 1,Reconciled financial transactions with QuickBooks,1,Supported,Page 1,"Reconciled ﬁnancial transactions with QuickBooks,
+reducing discrepancies by 8%",Criterion-specific rule
+Prior hybrid,R2-014,Communicating findings,Undercredit,0.5,Page 1,Crafted two comprehensive reports on Tableau per month,0,Unresolved,,,
+Prior hybrid,R2-005,SQL for reporting,Overcredit,0.5,Page 1,Managed and optimized Google BigQuery,1,Supported,Page 1,"Managed and optimized Google BigQuery, leading to a 77% reduction in query response times.",Criterion-specific rule
+Prior hybrid,R2-005,Excel analysis,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-005,Dashboard reporting,Exact,1,Page 1,Developed interactive data visualizations using D3.js,1,Supported,Page 1,"Developed interactive data visualizations using D3.js, which improved user engagement by 78%.",Criterion-specific rule
+Prior hybrid,R2-005,Data cleaning and validation,Exact,0.5,Page 1,Assisted in data quality assessments and cleansing,0.5,Partial,Page 1,"Assisted in data quality assessments and cleansing, enhancing data accuracy and reducing errors by
+31%.",Criterion-specific rule
+Prior hybrid,R2-005,Communicating findings,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-004,SQL for reporting,Exact,1,Page 1,Optimized data retrieval in Microsoft Azure SQL Data Warehouse,1,Supported,Page 1,"Optimized data retrieval in Microsoft Azure SQL Data Warehouse,
+achieving a 71% reduction in query response times.",Criterion-specific rule
+Prior hybrid,R2-004,Excel analysis,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-004,Dashboard reporting,Exact,1,Page 1,Created real-time dashboards using Google Data Studio,1,Supported,Page 1,"Developed advanced data visualizations in QlikView, which
+resulted in a 74% improvement in data accessibility.",Criterion-specific rule
+Prior hybrid,R2-004,Data cleaning and validation,Undercredit,1,Page 1,"Performed data quality assessments, identifying and rectifying data anomalies",0,Unresolved,,,
+Prior hybrid,R2-004,Communicating findings,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-001,SQL for reporting,Undercredit,1,Page 1,Constructed 60+ SQL statements to use with new dimensions and measures,0,Unresolved,,,
+Prior hybrid,R2-001,Excel analysis,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-001,Dashboard reporting,Exact,1,Page 1,Built 25+ dashboards and reports,1,Supported,Page 1,"Built 25+ dashboards and reports, illustrating the fall-out rate of
+customers engaged in a product purchase funnel
+Junior Business Intelligence Analyst
+Integra Partners
+July 2014 - January 2018 New York, NY",Criterion-specific rule
+Prior hybrid,R2-001,Data cleaning and validation,Exact,1,Page 1,Defined and validated data by working with 13 business partners,1,Supported,Page 1,"Deﬁned and validated data by working with 13 business partners to
+ensure data quality",Criterion-specific rule
+Prior hybrid,R2-001,Communicating findings,Exact,1,Page 1,presented findings to 12 executive team members,1,Supported,Page 1,"Discovered data stories and insights and presented ﬁndings to 12
+executive team members",Criterion-specific rule
+Prior hybrid,R2-008,SQL for reporting,Exact,1,Page 1,Used PostgreSQL for patient demographic analysis,1,Supported,Page 1,"Developed a framework for tracking Zimmer Biomet’s HIPAA
+regulatory compliance, lowering non-compliance incidents by
+18%.
+Business Operations Analyst
+CNO Financial Group
+2019 - 2022 Carmel, IN
+Held data audits using SQLite for double-checking annual
+ﬁnancial records, expediting the average audit time by 51
+minutes.",AI assessed an anchored passage
+Prior hybrid,R2-008,Excel analysis,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-008,Dashboard reporting,Undercredit,1,Page 1,Built 3 Google Cloud SQL dashboards,0,Mention only,Page 1,"Built 3 Google Cloud SQL dashboards for learning the latest
+healthcare market demands, resulting in a 14% increase in
+successful orthopedics product launches.",Criterion-specific rule
+Prior hybrid,R2-008,Data cleaning and validation,Exact,1,Page 1,Held data audits using SQLite for double-checking annual financial records,1,Supported,Page 1,"Developed a framework for tracking Zimmer Biomet’s HIPAA
+regulatory compliance, lowering non-compliance incidents by
+18%.
+Business Operations Analyst
+CNO Financial Group
+2019 - 2022 Carmel, IN
+Held data audits using SQLite for double-checking annual
+ﬁnancial records, expediting the average audit time by 51
+minutes.",Criterion-specific rule
+Prior hybrid,R2-008,Communicating findings,Undercredit,1,Page 1,convey expansion opportunities to executives,0,Unresolved,,,
+Prior hybrid,R2-003,SQL for reporting,Undercredit,0.5,Page 1,Implemented advanced data modeling techniques with Snowflake,0,Unresolved,,,
+Prior hybrid,R2-003,Excel analysis,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-003,Dashboard reporting,Exact,1,Page 1,Utilized Microsoft Power BI to develop comprehensive interactive dashboards,1,Supported,Page 1,"Utilized Microsoft Power BI to develop comprehensive
+interactive dashboards, resulting in a 44% increase in data
+accessibility.",AI assessed an anchored passage
+Prior hybrid,R2-003,Data cleaning and validation,Exact,0.5,Page 1,"Assisted in data analysis tasks, including data cleansing and transformation",0.5,Partial,Page 1,"Assisted in data analysis tasks, including data cleansing and
+transformation, contributing to a 66% improvement in data
+quality.",Criterion-specific rule
+Prior hybrid,R2-003,Communicating findings,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-011,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-011,Excel analysis,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-011,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-011,Data cleaning and validation,Overcredit,0.5,Page 1,Maintained a balanced cash drawer by reconciling transactions,1,Supported,Page 1,"Applied attention to detail in verifying product prices, which resulted in a 98.8% accuracy rate.",Criterion-specific rule
+Prior hybrid,R2-011,Communicating findings,Exact,1,Page 1,Presented strategic findings informed by MATLAB,1,Supported,Page 1,"Presented strategic ﬁndings informed by MATLAB on market trends and industry forecasts to a class of 44
+students.",Criterion-specific rule
+Prior hybrid,R2-006,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-006,Excel analysis,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-006,Dashboard reporting,Exact,1,Page 1,Designed Sisense dashboards to view inventory trends,1,Supported,Page 1,"Designed Sisense dashboards to view inventory trends and
+provide timely replenishment updates to retail associates,
+preventing 17 stockouts across 9 Nordstrom stores.",Criterion-specific rule
+Prior hybrid,R2-006,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-006,Communicating findings,Undercredit,1,Page 1,Reported underperforming regions found on QlikView analysis,0,Unresolved,,,
+Prior hybrid,R2-007,SQL for reporting,Undercredit,1,Page 1,Analyzed gas production trends on Snowflake,0,Unresolved,,,
+Prior hybrid,R2-007,Excel analysis,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-007,Dashboard reporting,Exact,1,Page 1,Built Google BigQuery dashboards,1,Supported,Page 1,"Built Google BigQuery dashboards for real-time supply
+chain insights, reducing time to identify bottlenecks by 3
+days.",Criterion-specific rule
+Prior hybrid,R2-007,Data cleaning and validation,Undercredit,0.5,Page 1,eliminating 43% of data errors found in manually-created reports,0,Unresolved,,,
+Prior hybrid,R2-007,Communicating findings,Undercredit,1,Page 1,Provided season-based Greenplum insights to senior sales employees,0,Unresolved,,,
+Prior hybrid,R2-009,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-009,Excel analysis,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-009,Dashboard reporting,Exact,1,Page 1,"Designed and created weekly and monthly comprehensive spending reports, abstracts, and charts",1,Supported,Page 1,"· Designed and created weekly and monthly comprehensive spending
+reports, abstracts, and charts to present data and guide investment
+strategies, and performed ad-hoc analysis and reporting.",Criterion-specific rule
+Prior hybrid,R2-009,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-009,Communicating findings,Undercredit,1,Page 1,contributed findings to management,0,Mention only,Page 1,"· Update daily cash position through analysis, investigation, and
+reporting on key movements and trends in the P&L lines.",Criterion-specific rule
+Prior hybrid,R2-024,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-024,Excel analysis,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-024,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-024,Data cleaning and validation,Overcredit,0.5,Page 1,"Balanced cash drawers, ATMs, and receipts",1,Supported,Page 1,"Handled deposits & loan payments, veriﬁed cash totals, cashed
+checks, and obtained required authorization",Criterion-specific rule
+Prior hybrid,R2-024,Communicating findings,Undercredit,0.5,Page 1,Tracked expenses and suggested improvements to management,0,Unresolved,,,
+Prior hybrid,R2-012,SQL for reporting,Undercredit,0.5,Page 1,Managed the integration of Snowflake into cost accounting processes,0,Unresolved,,,
+Prior hybrid,R2-012,Excel analysis,Undercredit,1,Page 1,Authored detailed financial summaries with Excel,0.5,Partial,Page 1,"Led the integration of Microsoft Excel into cost accounting practices,
+reducing manual data entry errors by 23%
+Junior Accountant
+Noblesville Schools
+2016 - 2019 Noblesville, IN",AI assessed an anchored passage
+Prior hybrid,R2-012,Dashboard reporting,Undercredit,0.5,Page 1,Expanded the use of Tableau for financial analytics,0,Unresolved,,,
+Prior hybrid,R2-012,Data cleaning and validation,Undercredit,1,Page 1,Systematized reconciliation using Workiva Wdesk,0,Unresolved,,,
+Prior hybrid,R2-012,Communicating findings,Undercredit,0.5,Page 1,Authored detailed financial summaries with Excel for transparency and better budget management,0,Unresolved,,,
+Prior hybrid,R2-010,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-010,Excel analysis,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-010,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-010,Data cleaning and validation,Undercredit,0.5,Page 1,Worked with 3 internal teams to conduct monthly budget audits,0,Unresolved,,,
+Prior hybrid,R2-010,Communicating findings,Exact,1,Page 1,Developed and delivered 30+ management reports to communicate key trends and opportunities,1,Supported,Page 1,"Developed and delivered 30+ management reports to communicate
+key trends and opportunities",Criterion-specific rule
+Prior hybrid,R2-013,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-013,Excel analysis,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-013,Dashboard reporting,Undercredit,1,Page 1,"monthly spending reports, abstracts, and charts",0,Unresolved,,,
+Prior hybrid,R2-013,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-013,Communicating findings,Exact,1,Page 1,strategic long-range planning recommendations for management,1,Supported,Page 1,"· Provided ﬁnancial guidance to Business/Functions,
+contributing to a 19% growth trend by developing strategic
+long-range planning recommendations for management",Criterion-specific rule
+Prior hybrid,R2-018,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-018,Excel analysis,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-018,Dashboard reporting,Overcredit,0,,,0.5,Partial,Page 1,"Veriﬁed 20+ patient charts and documents daily
+Medical Ofﬁce Receptionist
+Montgomery St.",AI assessed an anchored passage
+Prior hybrid,R2-018,Data cleaning and validation,Undercredit,0.5,Page 1,Verified 20+ patient charts and documents daily,0,Unresolved,,,
+Prior hybrid,R2-018,Communicating findings,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-016,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-016,Excel analysis,Undercredit,1,Page 1,Designed comprehensive financial models in Excel,0,Unresolved,,,
+Prior hybrid,R2-016,Dashboard reporting,Undercredit,1,Page 1,preparation of quarterly financial reports using Tableau,0,Unresolved,,,
+Prior hybrid,R2-016,Data cleaning and validation,Exact,0.5,Page 1,Formulated detailed lease audit reports for clients,0.5,Partial,Page 1,"Collaborated with the ﬁnance team to input property data
+into Argus Enterprise, enhancing the accuracy of asset
+valuations for a portfolio worth $16M",Criterion-specific rule
+Prior hybrid,R2-016,Communicating findings,Undercredit,0.5,Page 1,Formulated detailed lease audit reports for clients,0,Unresolved,,,
+Prior hybrid,R2-002,SQL for reporting,Undercredit,0.5,Page 1,Managed and maintained Oracle Database for reporting purposes,0,Unresolved,,,
+Prior hybrid,R2-002,Excel analysis,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-002,Dashboard reporting,Undercredit,0.5,Page 1,Implemented complex data models and reports in Salesforce,0,Unresolved,,,
+Prior hybrid,R2-002,Data cleaning and validation,Undercredit,0.5,Page 1,"Enacted data governance policies and procedures, ensuring data quality",0,Unresolved,,,
+Prior hybrid,R2-002,Communicating findings,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-015,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-015,Excel analysis,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-015,Dashboard reporting,Undercredit,0.5,Page 1,Employed Palantir to map complex financial crime networks,0,Unresolved,,,
+Prior hybrid,R2-015,Data cleaning and validation,Undercredit,0.5,Page 1,Implemented new data classification in Oracle Financial Services,0,Unresolved,,,
+Prior hybrid,R2-015,Communicating findings,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-017,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-017,Excel analysis,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-017,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-017,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-017,Communicating findings,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-019,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-019,Excel analysis,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-019,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-019,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-019,Communicating findings,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-020,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-020,Excel analysis,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-020,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-020,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-020,Communicating findings,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-021,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-021,Excel analysis,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-021,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-021,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-021,Communicating findings,Undercredit,0.5,Page 1,Prepared and presented bi-annual customer service reports to 21 executives and stakeholders,0,Unresolved,,,
+Prior hybrid,R2-022,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-022,Excel analysis,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-022,Dashboard reporting,Undercredit,1,Page 1,Utilized Tableau to create visual reports on record retrieval efficiency,0,Unresolved,,,
+Prior hybrid,R2-022,Data cleaning and validation,Undercredit,1,Page 1,Evaluated record discrepancies in Waystar,0,Unresolved,,,
+Prior hybrid,R2-022,Communicating findings,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-023,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-023,Excel analysis,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-023,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-023,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+Prior hybrid,R2-023,Communicating findings,Undercredit,0.5,Page 1,Identified and wrote 4 annual reports around operating errors,0,Unresolved,,,
+Hybrid,R2-014,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-014,Excel analysis,Exact,1,Page 1,Used MS Excel for sales data analysis,1,Supported,Page 1,"Used MS Excel for sales data analysis, identifying product
+categories that drove an additional $3M in revenue",Criterion-specific rule
+Hybrid,R2-014,Dashboard reporting,Exact,1,Page 1,Built eight dashboards using IBM Cognos Analytics,1,Supported,Page 1,"Built eight dashboards using IBM Cognos Analytics to
+monitor ﬁnancial KPIs and enhance reporting accuracy",Criterion-specific rule
+Hybrid,R2-014,Data cleaning and validation,Exact,1,Page 1,Reconciled financial transactions with QuickBooks,1,Supported,Page 1,"Reconciled ﬁnancial transactions with QuickBooks,
+reducing discrepancies by 8%",Criterion-specific rule
+Hybrid,R2-014,Communicating findings,Undercredit,0.5,Page 1,Crafted two comprehensive reports on Tableau per month,0,Unresolved,,,
+Hybrid,R2-005,SQL for reporting,Overcredit,0.5,Page 1,Managed and optimized Google BigQuery,1,Supported,Page 1,"Managed and optimized Google BigQuery, leading to a 77% reduction in query response times.",Criterion-specific rule
+Hybrid,R2-005,Excel analysis,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-005,Dashboard reporting,Exact,1,Page 1,Developed interactive data visualizations using D3.js,1,Supported,Page 1,"Developed interactive data visualizations using D3.js, which improved user engagement by 78%.",Criterion-specific rule
+Hybrid,R2-005,Data cleaning and validation,Exact,0.5,Page 1,Assisted in data quality assessments and cleansing,0.5,Partial,Page 1,"Assisted in data quality assessments and cleansing, enhancing data accuracy and reducing errors by
+31%.",Criterion-specific rule
+Hybrid,R2-005,Communicating findings,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-004,SQL for reporting,Exact,1,Page 1,Optimized data retrieval in Microsoft Azure SQL Data Warehouse,1,Supported,Page 1,"Optimized data retrieval in Microsoft Azure SQL Data Warehouse,
+achieving a 71% reduction in query response times.",Criterion-specific rule
+Hybrid,R2-004,Excel analysis,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-004,Dashboard reporting,Exact,1,Page 1,Created real-time dashboards using Google Data Studio,1,Supported,Page 1,"Developed advanced data visualizations in QlikView, which
+resulted in a 74% improvement in data accessibility.",Criterion-specific rule
+Hybrid,R2-004,Data cleaning and validation,Undercredit,1,Page 1,"Performed data quality assessments, identifying and rectifying data anomalies",0,Unresolved,,,
+Hybrid,R2-004,Communicating findings,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-001,SQL for reporting,Undercredit,1,Page 1,Constructed 60+ SQL statements to use with new dimensions and measures,0,Unresolved,,,
+Hybrid,R2-001,Excel analysis,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-001,Dashboard reporting,Exact,1,Page 1,Built 25+ dashboards and reports,1,Supported,Page 1,"Built 3 new dashboards and 10+ reports to meet the needs of the
+business, gathering all appropriate requirements",Criterion-specific rule
+Hybrid,R2-001,Data cleaning and validation,Exact,1,Page 1,Defined and validated data by working with 13 business partners,1,Supported,Page 1,"Deﬁned and validated data by working with 13 business partners to
+ensure data quality",Criterion-specific rule
+Hybrid,R2-001,Communicating findings,Exact,1,Page 1,presented findings to 12 executive team members,1,Supported,Page 1,"Discovered data stories and insights and presented ﬁndings to 12
+executive team members",Criterion-specific rule
+Hybrid,R2-008,SQL for reporting,Exact,1,Page 1,Used PostgreSQL for patient demographic analysis,1,Supported,Page 1,"Developed a framework for tracking Zimmer Biomet’s HIPAA
+regulatory compliance, lowering non-compliance incidents by
+18%.
+Business Operations Analyst
+CNO Financial Group
+2019 - 2022 Carmel, IN
+Held data audits using SQLite for double-checking annual
+ﬁnancial records, expediting the average audit time by 51
+minutes.",AI assessed an anchored passage
+Hybrid,R2-008,Excel analysis,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-008,Dashboard reporting,Undercredit,1,Page 1,Built 3 Google Cloud SQL dashboards,0,Mention only,Page 1,"Built 3 Google Cloud SQL dashboards for learning the latest
+healthcare market demands, resulting in a 14% increase in
+successful orthopedics product launches.",Criterion-specific rule
+Hybrid,R2-008,Data cleaning and validation,Exact,1,Page 1,Held data audits using SQLite for double-checking annual financial records,1,Supported,Page 1,"Developed a framework for tracking Zimmer Biomet’s HIPAA
+regulatory compliance, lowering non-compliance incidents by
+18%.
+Business Operations Analyst
+CNO Financial Group
+2019 - 2022 Carmel, IN
+Held data audits using SQLite for double-checking annual
+ﬁnancial records, expediting the average audit time by 51
+minutes.",Criterion-specific rule
+Hybrid,R2-008,Communicating findings,Undercredit,1,Page 1,convey expansion opportunities to executives,0,Unresolved,,,
+Hybrid,R2-007,SQL for reporting,Undercredit,1,Page 1,Analyzed gas production trends on Snowflake,0,Unresolved,,,
+Hybrid,R2-007,Excel analysis,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-007,Dashboard reporting,Exact,1,Page 1,Built Google BigQuery dashboards,1,Supported,Page 1,"Built Google BigQuery dashboards for real-time supply
+chain insights, reducing time to identify bottlenecks by 3
+days.",Criterion-specific rule
+Hybrid,R2-007,Data cleaning and validation,Overcredit,0.5,Page 1,eliminating 43% of data errors found in manually-created reports,1,Supported,Page 1,"Leveraged SAP BW’s standard reports for daily operations,
+eliminating 43% of data errors found in manually-created
+reports.",AI assessed an anchored passage
+Hybrid,R2-007,Communicating findings,Undercredit,1,Page 1,Provided season-based Greenplum insights to senior sales employees,0,Unresolved,,,
+Hybrid,R2-006,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-006,Excel analysis,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-006,Dashboard reporting,Exact,1,Page 1,Designed Sisense dashboards to view inventory trends,1,Supported,Page 1,"Developed a Tableau dashboard to visualize supply chain
+metrics, increasing monthly reporting accuracy by 18%.",Criterion-specific rule
+Hybrid,R2-006,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-006,Communicating findings,Exact,1,Page 1,Reported underperforming regions found on QlikView analysis,1,Supported,Page 1,"Reported underperforming regions found on QlikView
+analysis, enabling the marketing team to revamp campaigns
+and boost sales by 27% post-strategy realignment.",Criterion-specific rule
+Hybrid,R2-009,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-009,Excel analysis,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-009,Dashboard reporting,Exact,1,Page 1,"Designed and created weekly and monthly comprehensive spending reports, abstracts, and charts",1,Supported,Page 1,"· Designed and created weekly and monthly comprehensive spending
+reports, abstracts, and charts to present data and guide investment
+strategies, and performed ad-hoc analysis and reporting.",Criterion-specific rule
+Hybrid,R2-009,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-009,Communicating findings,Exact,1,Page 1,contributed findings to management,1,Supported,Page 1,"· Established new forecasting tracking and management reporting
+system to improve availability and accuracy of ﬁnancial data,
+triggering a 14% increase in accuracy.
+Financial Analysis Intern
+RaceTrac
+January 2016 - April 2016 Atlanta, GA",Criterion-specific rule
+Hybrid,R2-003,SQL for reporting,Undercredit,0.5,Page 1,Implemented advanced data modeling techniques with Snowflake,0,Unresolved,,,
+Hybrid,R2-003,Excel analysis,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-003,Dashboard reporting,Exact,1,Page 1,Utilized Microsoft Power BI to develop comprehensive interactive dashboards,1,Supported,Page 1,"Designed customized reports using Tableau, enhancing data-
+driven decision-making capabilities and reducing reporting
+errors by 51%.",Criterion-specific rule
+Hybrid,R2-003,Data cleaning and validation,Exact,0.5,Page 1,"Assisted in data analysis tasks, including data cleansing and transformation",0.5,Partial,Page 1,"Assisted in data analysis tasks, including data cleansing and
+transformation, contributing to a 66% improvement in data
+quality.",Criterion-specific rule
+Hybrid,R2-003,Communicating findings,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-011,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-011,Excel analysis,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-011,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-011,Data cleaning and validation,Overcredit,0.5,Page 1,Maintained a balanced cash drawer by reconciling transactions,1,Supported,Page 1,"Applied attention to detail in verifying product prices, which resulted in a 98.8% accuracy rate.",Criterion-specific rule
+Hybrid,R2-011,Communicating findings,Exact,1,Page 1,Presented strategic findings informed by MATLAB,1,Supported,Page 1,"Presented strategic ﬁndings informed by MATLAB on market trends and industry forecasts to a class of 44
+students.",Criterion-specific rule
+Hybrid,R2-002,SQL for reporting,Exact,0.5,Page 1,Managed and maintained Oracle Database for reporting purposes,0.5,Partial,Page 1,"Collaborated with cross-functional teams to optimize
+Amazon Redshift data warehouse, leading to a 63%
+improvement in query performance.",Criterion-specific rule
+Hybrid,R2-002,Excel analysis,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-002,Dashboard reporting,Undercredit,0.5,Page 1,Implemented complex data models and reports in Salesforce,0,Unresolved,,,
+Hybrid,R2-002,Data cleaning and validation,Undercredit,0.5,Page 1,"Enacted data governance policies and procedures, ensuring data quality",0,Unresolved,,,
+Hybrid,R2-002,Communicating findings,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-023,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-023,Excel analysis,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-023,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-023,Data cleaning and validation,Overcredit,0,,,1,Supported,Page 1,"Collected, tracked, and reported standardized performance
+metrics for 100+ employees",Criterion-specific rule
+Hybrid,R2-023,Communicating findings,Undercredit,0.5,Page 1,Identified and wrote 4 annual reports around operating errors,0,Unresolved,,,
+Hybrid,R2-024,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-024,Excel analysis,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-024,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-024,Data cleaning and validation,Overcredit,0.5,Page 1,"Balanced cash drawers, ATMs, and receipts",1,Supported,Page 1,"Handled deposits & loan payments, veriﬁed cash totals, cashed
+checks, and obtained required authorization",Criterion-specific rule
+Hybrid,R2-024,Communicating findings,Undercredit,0.5,Page 1,Tracked expenses and suggested improvements to management,0,Unresolved,,,
+Hybrid,R2-012,SQL for reporting,Undercredit,0.5,Page 1,Managed the integration of Snowflake into cost accounting processes,0,Unresolved,,,
+Hybrid,R2-012,Excel analysis,Undercredit,1,Page 1,Authored detailed financial summaries with Excel,0.5,Partial,Page 1,"Led the integration of Microsoft Excel into cost accounting practices,
+reducing manual data entry errors by 23%
+Junior Accountant
+Noblesville Schools
+2016 - 2019 Noblesville, IN",AI assessed an anchored passage
+Hybrid,R2-012,Dashboard reporting,Undercredit,0.5,Page 1,Expanded the use of Tableau for financial analytics,0,Unresolved,,,
+Hybrid,R2-012,Data cleaning and validation,Undercredit,1,Page 1,Systematized reconciliation using Workiva Wdesk,0,Unresolved,,,
+Hybrid,R2-012,Communicating findings,Undercredit,0.5,Page 1,Authored detailed financial summaries with Excel for transparency and better budget management,0,Unresolved,,,
+Hybrid,R2-010,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-010,Excel analysis,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-010,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-010,Data cleaning and validation,Undercredit,0.5,Page 1,Worked with 3 internal teams to conduct monthly budget audits,0,Unresolved,,,
+Hybrid,R2-010,Communicating findings,Exact,1,Page 1,Developed and delivered 30+ management reports to communicate key trends and opportunities,1,Supported,Page 1,"Developed and delivered 30+ management reports to communicate
+key trends and opportunities",Criterion-specific rule
+Hybrid,R2-018,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-018,Excel analysis,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-018,Dashboard reporting,Overcredit,0,,,0.5,Partial,Page 1,"Veriﬁed 20+ patient charts and documents daily
+Medical Ofﬁce Receptionist
+Montgomery St.",AI assessed an anchored passage
+Hybrid,R2-018,Data cleaning and validation,Undercredit,0.5,Page 1,Verified 20+ patient charts and documents daily,0,Unresolved,,,
+Hybrid,R2-018,Communicating findings,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-016,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-016,Excel analysis,Undercredit,1,Page 1,Designed comprehensive financial models in Excel,0,Unresolved,,,
+Hybrid,R2-016,Dashboard reporting,Undercredit,1,Page 1,preparation of quarterly financial reports using Tableau,0,Unresolved,,,
+Hybrid,R2-016,Data cleaning and validation,Exact,0.5,Page 1,Formulated detailed lease audit reports for clients,0.5,Partial,Page 1,"Collaborated with the ﬁnance team to input property data
+into Argus Enterprise, enhancing the accuracy of asset
+valuations for a portfolio worth $16M",Criterion-specific rule
+Hybrid,R2-016,Communicating findings,Undercredit,0.5,Page 1,Formulated detailed lease audit reports for clients,0,Unresolved,,,
+Hybrid,R2-013,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-013,Excel analysis,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-013,Dashboard reporting,Undercredit,1,Page 1,"monthly spending reports, abstracts, and charts",0,Unresolved,,,
+Hybrid,R2-013,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-013,Communicating findings,Undercredit,1,Page 1,strategic long-range planning recommendations for management,0,Unresolved,,,
+Hybrid,R2-015,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-015,Excel analysis,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-015,Dashboard reporting,Undercredit,0.5,Page 1,Employed Palantir to map complex financial crime networks,0,Unresolved,,,
+Hybrid,R2-015,Data cleaning and validation,Undercredit,0.5,Page 1,Implemented new data classification in Oracle Financial Services,0,Unresolved,,,
+Hybrid,R2-015,Communicating findings,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-017,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-017,Excel analysis,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-017,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-017,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-017,Communicating findings,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-019,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-019,Excel analysis,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-019,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-019,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-019,Communicating findings,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-020,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-020,Excel analysis,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-020,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-020,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-020,Communicating findings,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-021,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-021,Excel analysis,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-021,Dashboard reporting,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-021,Data cleaning and validation,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-021,Communicating findings,Undercredit,0.5,Page 1,Prepared and presented bi-annual customer service reports to 21 executives and stakeholders,0,Unresolved,,,
+Hybrid,R2-022,SQL for reporting,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-022,Excel analysis,Exact,0,,,0,Unresolved,,,
+Hybrid,R2-022,Dashboard reporting,Undercredit,1,Page 1,Utilized Tableau to create visual reports on record retrieval efficiency,0,Unresolved,,,
+Hybrid,R2-022,Data cleaning and validation,Undercredit,1,Page 1,Evaluated record discrepancies in Waystar,0,Unresolved,,,
+Hybrid,R2-022,Communicating findings,Exact,0,,,0,Unresolved,,,
